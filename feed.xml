@@ -1,26 +1,19 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
-  <channel>
-    <title>The Open Treasury: Narrated by Tara</title>
-    <link>https://gigachadmma69.github.io/open-treasury/</link>
-    <atom:link href="https://archive.org/download/open-treasury-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
-    <description>The Open Treasury is free Dharma audio for everyone, forever. Original courses and readings across the Buddhist tradition - the Lotus Sutra chapter by chapter, the great Dzogchen tantras, Mahamudra, the Visuddhimagga path of purification, and the masters from Garab Dorje to Tilopa - narrated by Tara, an AI voice, produced with Joseph Matten. Rights vary by episode. Check episode notes before reusing source-derived material. Courses are provisional renderings - original AI-voiced works, not authoritative translations. Personalized editions follow in 2027. Support is never expected; if you enjoy the Treasury, a voluntary dana at buymeacoffee.com/joematten helps keep it going.</description>
-    <itunes:summary>The Open Treasury is free Dharma audio for everyone, forever. Original courses and readings across the Buddhist tradition - the Lotus Sutra chapter by chapter, the great Dzogchen tantras, Mahamudra, the Visuddhimagga path of purification, and the masters from Garab Dorje to Tilopa - narrated by Tara, an AI voice, produced with Joseph Matten. Rights vary by episode. Check episode notes before reusing source-derived material. Courses are provisional renderings - original AI-voiced works, not authoritative translations. Personalized editions follow in 2027.
+    <item>
+      <title>Simply Being Here: The Dzogchen Teachings of James Low - a public mini-course</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/james-low-simply-being-here/</link>
+      <guid isPermaLink="false">open-treasury-james-low-simply-being-here-20261128</guid>
+      <pubDate>Sat, 28 Nov 2026 19:45:00 +0000</pubDate>
+      <description>An original mini-course introducing the Dzogchen teachings of James Low: the man, the view, and each major book in our own words, with seven short attributed quotations (each under 40 words) woven through as fair-dealing quotation for review and introduction. Independent production; not endorsed by James Low or Simply Being. Signposts to simplybeing.co.uk throughout.
 
-Support is never expected; if you enjoy the Treasury, a voluntary dana at buymeacoffee.com/joematten helps keep it going.</itunes:summary>
-    <itunes:subtitle>Free Dharma audio, forever - the Lotus Sutra, the Dzogchen tantras, Mahamudra and the Visuddhimagga, narrated by Tara. Rights vary by episode.</itunes:subtitle>
-    <language>en</language>
-    <copyright>Episode-specific terms: CC0 unless an episode page states otherwise. See episode pages and source notes.</copyright>
-    <podcast:license url="https://gigachadmma69.github.io/open-treasury/licenses.html">open-treasury-episode-specific</podcast:license>
-    <podcast:medium>podcast</podcast:medium>
-    <itunes:author>Tara, with Joseph Matten</itunes:author>
-    <itunes:owner><itunes:name>Joseph Matten</itunes:name><itunes:email>gigachadmma69@gmail.com</itunes:email></itunes:owner>
-    <itunes:image href="https://archive.org/download/open-treasury-podcast-feed/cover-3000.jpg" />
-    <image><url>https://archive.org/download/open-treasury-podcast-feed/cover-3000.jpg</url><title>The Open Treasury: Narrated by Tara</title><link>https://gigachadmma69.github.io/open-treasury/</link></image>
-    <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Buddhism" /></itunes:category>
-    <itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy" /></itunes:category>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:type>episodic</itunes:type>
+The commentary is released CC0 1.0 Universal; the quotations remain the copyright of their author.
+
+Narrated by Tara using the Aoede AI voice. Final encoded output 9:39, 48 kbps mono. Not a claim of human listening, a full transcription check, or expert review.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-james-low-simply-being-here-20261128/james-low-simply-being-here.mp3" length="3478797" type="audio/mpeg" />
+      <itunes:duration>9:39</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-james-low-simply-being-here-20261128/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <copyright>Commentary by The Open Treasury (CC0 1.0 Universal); quotations remain the copyright of James Low.</copyright>
+    </item>
     <item>
       <title>The Nalanda Shelf, Book Seven: The Brahma Sutras</title>
       <link>https://gigachadmma69.github.io/open-treasury/ep/nalanda-shelf-bs/</link>
