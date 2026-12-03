@@ -1,0 +1,87 @@
+This is the Open Treasury, and this is a course called How Far Can Reason Take You. The short version of the question: can you think your way all the way to realization? About thirty minutes, a handful of the sharpest minds who ever tried, and one honest answer at the end.
+
+Here is the plan. We will take reason seriously, as seriously as the people who loved it most. We will follow it up the ladder, step by step, and at each step we will ask the same thing. Where does this thinker hit the wall, and what do they say about the wall? The Indian logicians, Dignaga and Dharmakirti. Nagarjuna, who turned reason on itself. Wittgenstein. Derrida. Lacan and Deleuze. Jung, briefly. And then the traditions that said, in so many words, stop talking and point.
+
+A word on sources, because this course makes claims about a lot of people. For the philosophers I leaned on the Stanford Encyclopedia of Philosophy and the Internet Encyclopedia of Philosophy, plus one primary text I read in full, Wittgenstein's Tractatus in the 1922 Ogden translation, which is in the public domain. For Nagarjuna I used Jay Garfield's translation and a published article of his. For the Buddha's silence, the Pali discourse in Thanissaro Bhikkhu's translation on Access to Insight. I did not read all of Derrida, Lacan or Deleuze, and I will not pretend to. When I compare them to Buddhist ideas, the comparison is mine. I will say so each time.
+
+Start with the people who believed in reason most.
+
+Dignaga, in the fifth or sixth century, and Dharmakirti, about a century later, built the most rigorous theory of knowledge in Indian Buddhism. Here is the core, as the Stanford Encyclopedia lays it out. There are only two kinds of knowledge, two sources, in their word pramana. Perception, and inference. And perception, they say, is purely non-conceptual and non-linguistic. Inference is conceptual, linguistic thinking that proceeds on good reasons.
+
+Sit with what that does. The objects of perception are what Dharmakirti calls particulars, this exact patch of red, here, now. The objects of thought are universals, like the idea of red, or color, or cow. And on their view, universals are fictions. Useful ones, needed for thought and language, but not real in the way the particular is real. In the Stanford wording, what is real is only the particular, and what demarcates the real from the fictional is that the real has causal power.
+
+Now notice what the best reasoners in Buddhist India did with their reason. They used it to prove that reason cannot touch the real thing. Thinking works on concepts. Concepts are constructions. What you actually meet, before the label arrives, comes in a different channel, and no argument is that channel.
+
+That is the first wall, and the logicians built it themselves. Reason can tell you precisely what thought is, and in doing so it marks the place where thought is not.
+
+Second thinker: Nagarjuna. He lived around the second century, and he is the person who took the sharpest tool in the Indian toolbox and turned it on every claim, including the claims of Buddhists.
+
+His method, in a sentence: take any proposition about how things ultimately are, and show that it falls apart when you press it. Things have their own nature. Things lack their own nature. Both. Neither. The classic four-cornered argument, and he runs it again and again.
+
+If you stopped there, you would think he was building up to a doctrine, the doctrine of emptiness. And then comes one of the great plot twists in philosophy. In the thirteenth chapter of his Fundamental Verses on the Middle Way, he says, in Jay Garfield's translation, that the victorious ones have said emptiness is the relinquishing of all views, and that for whoever makes emptiness into a view, that person will accomplish nothing.
+
+Garfield adds a note on the last words. The Sanskrit can also be translated incurable. Emptiness is the medicine. If you turn the medicine into a belief to hold, the medicine becomes the disease.
+
+Listen to what that says about reason. Nagarjuna used reasoning to pull every view out from under you, and then warned you not to put a view back in the empty seat. Even the conclusion is a ladder. We will meet that word again in a moment.
+
+One more voice from the earliest layer, before the philosophers. In the Pali discourse called the Shorter Instructions to Malunkyaputta, a monk named Malunkyaputta tells the Buddha he cannot accept something. The Buddha has left certain questions undeclared. Is the cosmos eternal or not. Is it finite or infinite. Are the soul and the body the same. Does a Tathagata exist after death. The monk says, either answer me or I will leave the order.
+
+The Buddha does not answer the questions. He tells a story. A man is struck by a poisoned arrow. His friends bring a surgeon. And the man says: I won't have this arrow removed until I know whether the man who wounded me was a noble warrior, a brahman, a merchant, or a worker. Until I know his name and his clan. Until I know whether he was tall, medium, or short. Until I know whether the bow was a long bow or a crossbow. And in the story, the man would die, and those things would still remain unknown to him.
+
+The point is not that the questions are stupid. The point is that the first job is the arrow. Reason is wonderful for diagnosing the wound. It becomes a trap when it turns into a way of never getting the arrow out. I will give you my own reading of that: Buddhism has never been anti-thought. It has been against thought as a place to hide.
+
+Now we cross to twentieth century Vienna, and a man who never meant to be any kind of Buddhist.
+
+Ludwig Wittgenstein, in the Tractatus, tried to do something that sounds like Dignaga's project. Draw the limits of what can be said, from the inside, using logic. His own preface puts it plainly. What can be said at all can be said clearly, and whereof one cannot speak, thereof one must be silent. The book, he says, will draw a limit not to thinking but to the expression of thoughts.
+
+And near the end, he writes this, which I will give you in the 1922 translation. "Not how the world is, is the mystical, but that it is." And a little later: "The solution of the problem of life is seen in the vanishing of this problem." And then the passage everyone remembers. "My propositions are elucidatory in this way: he who understands me finally recognizes them as senseless, when he has climbed out through them, on them, over them. He must so to speak throw away the ladder, after he has climbed up on it. He must surmount these propositions; then he sees the world rightly."
+
+Then the last line of the book. "Whereof one cannot speak, thereof one must be silent."
+
+Hear how close that is to Nagarjuna's twist. Climb the ladder of reasoning, all the way, and then recognize the ladder itself as the thing to leave behind.
+
+Now the honest note, because it matters. Wittgenstein was not a Buddhist, and I am not claiming he meant what Nagarjuna meant. The Stanford Encyclopedia describes how he later turned against much of the Tractatus in his later work, the Philosophical Investigations. And scholars argue about how to read that ladder passage. Some read it as saying the book's sentences are strictly nonsense, others as saying they gesture at something that cannot be said. What I can say is that two thinkers, working with completely different tools on opposite sides of the world, arrived at the same structure: reason, pushed hard enough, tells you where reason stops, and then asks you to see from there.
+
+Next, a thinker who goes after reason from another direction. Jacques Derrida.
+
+I will be careful here, because Derrida is easy to misrepresent. The Internet Encyclopedia describes his argument this way: signification always refers to other signs, and one can never reach a sign that refers only to itself. This endless referral, never arriving at meaning itself, is what he calls arche-writing. And his word for the movement is differance, spelled with an a, which combines difference and deferral. The meaning of anything stays out of reach, because signs present what they mean never directly but only through other signs, and the deferral never ends.
+
+Compare that with Dharmakirti's fictional universals, and with Nagarjuna's claim that nothing has its own nature. All three are saying that language does not deliver the thing. They differ on what follows. Derrida holds that there is no final presence waiting at the end of the chain, a conclusion about meaning inside language. Nagarjuna and Dharmakirti say the chain of concepts is not where freedom or the real is found, and that something else, direct and non-conceptual, is. Parallel, yes. Identical, no. Some scholars have written whole books comparing Derrida and Buddhism, and I have not read them, so I will not borrow their conclusions.
+
+What I will say is this: a mind that has watched its own reasoning dissolve, the way Derrida describes, is very well prepared for the next step in the Buddhist story, and it is also in danger of stopping there. Because dissolving meaning is a result. It is not a recognition.
+
+Two more philosophers, who come at the wall from inside the mind.
+
+Jacques Lacan divided experience into three registers: the Imaginary, the Symbolic, and the Real. The Symbolic is language, law, the social order of signifiers. And the Real, in the Stanford Encyclopedia's summary of his later thought, is made up of things and phenomena that escape, resist or thwart the powers of the symbolic order. Lacan's late program of formalization, his math-like diagrams, was meant, in that summary, to show with exactness the limits of the sayable, and so to touch the Real by showing what cannot be pinned down.
+
+Notice the method again. He does not describe the Real. He builds a structure whose purpose is to point at the hole in it. That is the same trick as the ladder, and the same trick as emptiness. Whether the Lacanian Real is anything like what Buddhists call the nature of mind is an open question, and I do not think anyone should be sure.
+
+Gilles Deleuze asks a different question: how does thinking even begin? In Difference and Repetition, as the Stanford Encyclopedia describes it, he attacks what he calls the dogmatic image of thought. This is the idea that we have a natural disposition to think, that thought is a harmonious meeting of our faculties, with common sense as its center. Deleuze denies the first part. We do not think naturally, he says. We are forced to think, by an encounter that jolts us. In my reading, that is exactly the experience of a shock, a loss, a paradox that will not resolve. It is why a good koan or a good argument can work like a blow. It is not the logic doing it. It is the break.
+
+Now Jung, briefly, and with real caution, because I only read short quotations, not the whole commentary.
+
+Jung wrote about Eastern thought several times, and I read only short passages from a few of those works. In a 1929 commentary on a Chinese Taoist text, the Secret of the Golden Flower, he calls the Eastern approach an understanding through life, not through the intellect alone. In Psychology and Alchemy he describes Western man as ego-bound and thing-bound, seeing only particulars. And in a 1939 psychological commentary on the Tibetan Book of the Great Liberation, he says that the Christian formulas and Buddhist images can both be polished smooth by constant usage, so that what remains is only banal superficiality and meaningless paradox. I would not take Jung as an authority on Buddhism. What he gives us is a diagnosis from outside: the Western habit of treating understanding as something the head does. It is a useful mirror, and a limited one.
+
+So where do the traditions go when reason runs out?
+
+The Chan school in China gave its answer in four lines. The Stanford Encyclopedia reports the formula that Song dynasty Chan used to describe itself: a special transmission outside the scriptures; not established upon words and letters; directly pointing to the human heartmind; seeing nature and becoming a Buddha.
+
+A caution that the same Stanford article gives. This is how Chan came to represent itself, in the Song dynasty. It is a later slogan, not a quote from the early masters, and the school itself was full of scriptural study. So hold it as a self-portrait, not as history.
+
+And Dzogchen, the tradition this treasury returns to most, puts the same thing in three statements attributed to Garab Dorje. Introduce the nature of mind directly. Decide on one thing, and one thing only. Have confidence in the liberation of whatever arises. We came across them in the Unbroken Line, as the last testament in the casket. Notice the order. First the pointing. Then the decision. Then the confidence. The reasoning is not absent from Dzogchen, and many of its great writers were serious scholars. But it is not the engine. It is the clearing.
+
+So here is my honest answer to how far reason can take you.
+
+It can go a very long way in the negative. Reason can show that your concepts are constructions. It can show that the self you defend cannot be found where you look for it. It can show that every view you hold, including the one you are proudest of, is a view. Dharmakirti, Nagarjuna and the others did this with astonishing rigor, and you can feel it work. Something loosens.
+
+Second, reason can protect you. It gives you something to fall back on when a recognition fades, and it keeps you from being fooled by someone else's confident story. That is no small thing.
+
+But third, and this is the point of every thinker in this course, reason cannot be the recognition. Dignaga drew the line himself. Perception is non-conceptual and thought is not. Nagarjuna said the end of the argument is the end of views. Wittgenstein said throw away the ladder. Lacan and Derrida, in their own way, said the thing you want is not on the chain of signs. And the Chan and Dzogchen teachers said: look.
+
+If you want a single image for it, I would give you this one. Reason is a very good surgeon. It can remove the arrow. It cannot make you well by describing health.
+
+And here is a short experiment, which is my suggestion and not any tradition's instruction. Next time you read an argument that moves you, notice the moment after the last sentence, when the thinking pauses. Before the next thought arrives, there is a gap. Do not try to hold it. Just notice that you can be aware of that gap, and that no reason put you there. That is the kind of thing the pointing is about, at the very lowest dose. Test it for yourself.
+
+A closing note on what I did and did not read. I read the Tractatus passages directly, in a public domain translation. I read encyclopedia accounts of Dharmakirti, Derrida, Lacan, Deleuze and Chan, and I relied on Jay Garfield for the Nagarjuna verse, with his translator's note. I read the Pali discourse in Thanissaro Bhikkhu's translation. For Jung I read quotations only. The comparisons between these thinkers and Buddhist ideas are my own reading, offered as a way to think, not as what any of them said.
+
+This has been the Open Treasury. May whatever clarity there is here go to all beings.
