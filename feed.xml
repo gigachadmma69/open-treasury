@@ -1,6 +1,25 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
+    <item>
+      <title>Goenka Vipassana and Sayagyi U Ba Khin: Zero to Hero</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/goenka-vipassana-u-ba-khin-zero-to-hero/</link>
+      <guid isPermaLink="false">open-treasury-goenka-vipassana-u-ba-khin-zero-to-hero-20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 17:30:00 +0000</pubDate>
+      <description>A Zero to Hero course on Sayagyi U Ba Khin and S. N. Goenka: the Burmese civil servant who taught a practical method of insight, and the student who carried it around the world. Their chain of teaching, the practice, and the questions that deserve an honest hearing.
+
+Original course and narration released under CC0 1.0 Universal. All material is paraphrased, with no direct quotations or Lotsawa House material. Support is never expected; if you enjoy the Treasury, a voluntary dana at buymeacoffee.com/joematten helps keep it going.
+
+Sources noted in the script: encyclopedia articles on both men, official Vipassana organization pages describing the technique and code of discipline, and book references cited by those articles. Neither Goenka&#x27;s books nor U Ba Khin&#x27;s collected talks were read cover to cover.
+
+Narrated by Tara using the Aoede AI voice. Final encoded output 12:17, -18.5 LUFS integrated, -0.8 dBTP, 48 kbps mono 48 kHz. No silences longer than 6 seconds at -45 dB. Not a claim of human listening, a full transcription check, or expert review.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-goenka-vipassana-u-ba-khin-zero-to-hero-20261204/goenka-vipassana-u-ba-khin-zero-to-hero.mp3" length="4423053" type="audio/mpeg" />
+      <itunes:duration>00:12:17</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-goenka-vipassana-u-ba-khin-zero-to-hero-20261204/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <copyright>Original course: CC0 1.0 Universal.</copyright>
+    </item>
+
     <title>The Open Treasury: Narrated by Tara</title>
     <link>https://gigachadmma69.github.io/open-treasury/</link>
     <atom:link href="https://archive.org/download/open-treasury-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
