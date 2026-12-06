@@ -2,6 +2,21 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <item>
+      <title>Indian Philosophy: A History of Flux</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/indian-philosophy-flux/</link>
+      <guid isPermaLink="false">open-treasury-indian-philosophy-flux-20261206</guid>
+      <pubDate>Sun, 06 Dec 2026 17:55:00 +0000</pubDate>
+      <description>An intellectual history of Indian philosophy from the Rigveda and Upanishads through Buddhism, Yogacara, Nagarjuna, Dharmakirti, Kashmir Shaivism, Dzogchen and Mahamudra: who adds what, who cuts what, what gets restored.
+
+Original synthesis, scripted and AI-narrated by Tara for Open Treasury, with short public-domain quotations (Griffith&#x27;s Rigveda, Muller&#x27;s Upanishads). Dates for some early figures are scholarly estimates. This audio is not transmission and not a substitute for a teacher.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-indian-philosophy-flux-20261206/indian-philosophy-flux.mp3" length="56763079" type="audio/mpeg" />
+      <itunes:duration>01:58:15</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-indian-philosophy-flux-20261206/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <copyright>Commentary and narration CC0. Quotations from public-domain translations (Griffith 1896; Muller 1879).</copyright>
+    </item>
+
+    <item>
       <title>James Low: The Person</title>
       <link>https://gigachadmma69.github.io/open-treasury/ep/james-low-the-person/</link>
       <guid isPermaLink="false">open-treasury-james-low-the-person-20261206</guid>
