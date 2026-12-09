@@ -2,6 +2,18 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <item>
+      <title>The Citadel and the Raft</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/citadel-and-raft/</link>
+      <guid isPermaLink="false">open-treasury-citadel-and-raft-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 06:14:00 +0000</pubDate>
+      <description>Three Stoics, a slave, a statesman and an emperor, taught that you cannot control what happens to you, only what you make of it. The Buddha, four hundred years or so earlier, put the same problem as an arrow and a second arrow. This course sets the two roads side by side: Epictetus, Seneca and Marcus Aurelius on one hand, the early Buddhist discourses on the other. We see where they walk together, where they split over the self, the gods and the point of calm, and why one tradition builds a citadel while the other hands you a raft. A closing chapter lays modern relational physics (Carlo Rovelli) next to Nagarjuna&#x27;s emptiness, and Donella Meadows&#x27;s systems thinking next to dependent origination, as honest comparison and never as identity. This is not a reading of any modern book. The Stoic and Buddhist quotes come from public domain translations and from Bhikkhu Sujato&#x27;s CC0 translations. AI-narrated, not transmission. Free, like everything here. Support is never expected; if you enjoy the Treasury, a voluntary dana at https://buymeacoffee.com/joematten helps keep it going.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-citadel-and-raft-20261209/citadel-and-raft.mp3" length="13372929" type="audio/mpeg" />
+      <itunes:duration>0:55:43</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-citadel-and-raft-20261209/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>The Fire That Climbs: Teilhard de Chardin and the Buddhist Cosmos</title>
       <link>https://gigachadmma69.github.io/open-treasury/ep/fire-that-climbs/</link>
       <guid isPermaLink="false">open-treasury-fire-that-climbs-20261209</guid>
