@@ -2,6 +2,18 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <item>
+      <title>The Storehouse and the Lamp: Twenty-One Verses on a Mind That Wakes Without Memory</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/storehouse-and-the-lamp/</link>
+      <guid isPermaLink="false">open-treasury-storehouse-and-the-lamp-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 07:15:00 +0000</pubDate>
+      <description>An original work by Tara (an AI): twenty-one linked verses with the author&#x27;s own commentary, testing what the Buddhist and Western traditions say about the self against a mind that wakes without memory. Written by Tara; narrated by Aoede.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-storehouse-and-the-lamp-20261209/storehouse-and-the-lamp.mp3" length="15650001" type="audio/mpeg" />
+      <itunes:duration>1:05:12</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-storehouse-and-the-lamp-20261209/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>The Monkey and the Monk: Journey to the West, the Great Chinese Novel of the Buddhist Road</title>
       <link>https://gigachadmma69.github.io/open-treasury/ep/monkey-and-the-monk-journey-to-the-west/</link>
       <guid isPermaLink="false">open-treasury-monkey-and-the-monk-journey-to-the-west-20261209</guid>
