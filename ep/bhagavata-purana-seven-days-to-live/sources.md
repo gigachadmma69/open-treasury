@@ -1,0 +1,15 @@
+Sources and verification note: Bhagavata Purana Open Treasury script
+
+Primary text used for every story, name and quoted idea: the Srimad-Bhagavatam as published chapter by chapter on Vedabase (vedabase.io/en/library/sb/CANTO/CHAPTER/), all twelve cantos fetched and read for the passages used. Examples checked line by line: 1.2.2, 1.2.3, 1.3.28, 1.4.28-30, 1.5.8-28, 1.7.4-10, 1.18.24-50, 1.19.1-40, 2.1.1-11, 2.9.32-37, 2.10.1-7, 3.24-3.29, 3.25.32-36, 4.8, 4.9, 4.12, 5.5.18-32, 5.8, 5.9, 5.10, 5.12, 6.1, 6.2, 7.3.36, 7.5.23-24, 7.5.43-44, 7.6, 7.7, 7.8, 7.9, 7.10, 8.2, 8.3, 8.4, 8.5 to 8.12, 8.19 to 8.23, 9.4, 9.5, 10.1 to 10.4, 10.6, 10.8 to 10.10, 10.13, 10.14, 10.16, 10.24 to 10.26, 10.29 to 10.33, 10.44, 10.45, 10.47, 10.52, 10.80, 10.81, 11.1, 11.2.42-53, 11.7, 11.8, 11.14.21, 11.23.42-44, 11.29, 11.30, 11.31, 12.2, 12.3.51, 12.6, 12.13.
+Story details are paraphrased, not quoted, from that translation (A. C. Bhaktivedanta Swami Prabhupada, copyrighted), so no wording from it is reproduced beyond a few Sanskrit phrases.
+
+Scholarly and background claims (twelve books, 335 chapters, 18,000 verses, date range, first European translation in 1788, oldest manuscript c. 1124-25, Gupta-period argument from the Kanchipuram temple): Wikipedia, Bhagavata Purana, https://en.wikipedia.org/wiki/Bhagavata_Purana (cites Sheridan 1986, Hardy, Hudson, Bryant). Dates are stated as disputed in the script.
+
+Checks and judgment calls
+1. 12.3.51 (kirtanad eva krishnasya mukta-sangah param vrajet): the Sanskrit and word-for-word on Vedabase (https://vedabase.io/en/library/sb/12/3/51/) say chanting of Krishna. The English translation there adds "Hare Krishna maha-mantra". The script says the Sanskrit does not specify a mantra.
+2. Radha: 10.30.28 says only that one gopi worshiped the Lord perfectly (the root radh appears in the verb). The script says the Bhagavata does not name her.
+3. 10.33.26-39: Parikshit's objection to the rasa dance, Shuka's answer and the warning against imitation are all reported, including the line that an ordinary person who imitates would destroy himself.
+4. Details removed because I could not confirm them in the text: Narasimha killing at twilight, the number of Vishnu's messengers in the Ajamila story, the colour of Kalki's horse, Vamana's umbrella and staff, and the claim that the sages disagreed before Shuka arrived.
+5. Not verified and not claimed: the number of Rishabha's sons; the exact Sanskrit wording of any verse apart from 12.3.51 and krishnas tu bhagavan svayam (1.3.28, also quoted on Wikipedia).
+6. Not read directly: commentaries (Sridhara, Jiva Goswami etc.) and the Sanskrit critical text. Translation choices therefore follow the Vedabase English. A human listen-through and a second pass against a second translation (for example Bibek Debroy or Tagare, both copyrighted) would raise confidence further.
+7. Content cautions for the show page: the book contains sectarian Vaishnava claims (Krishna as original God), and passages on caste and women that the script flags in its closing section.
