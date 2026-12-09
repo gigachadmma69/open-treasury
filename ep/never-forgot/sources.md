@@ -1,0 +1,18 @@
+# Sources: The Ones Who Never Forgot
+
+- Bhagavad Gita, chapter 4, quoted from K.T. Telang's translation, Sacred Books of the East vol. 8 (1882), public domain. Read via thecollectivepress.org's machine-read edition of SBE vol. 8: https://thecollectivepress.org/lycaeum/read/sbe%3A08?p=58
+- Shiva Sutras of Vasugupta 1.2, '(Limited) knowledge is bondage' (jnanam bandhah), 1912 P.T. Srinivasa Iyengar translation, public domain; read via munipy.com: https://munipy.com/Hinduism/Tantra-and-Beyond/Trika-Shaivism/Shiva-Sutras-of-Vasugupta/Shiva-Sutra-1.2 (the commentary point on bondage manifested through Shiva's sovereign will is from the vritti material on that page).
+- Plato, Meno, Jowett translation (public domain): https://en.wikisource.org/wiki/The_Dialogues_of_Plato_(Jowett)/Meno . The Myth of Er (Republic, Book 10) river-of-Unmindfulness passage is paraphrased, not quoted.
+- Garab Dorje: the birth, the dream and the age-seven debate are the tradition's hagiographic account, labeled as such in the episode; one telling: https://www.woeselcholing.hk/en/lineage/garab-dorje . The Three Words that Strike the Vital Point are rendered in our own words, as the episode says. The scholarly caveat (no contemporary documents, texts surface centuries later) reflects mainstream academic positions.
+- Padmasambhava: the lotus birth and the song to King Indrabhuti are the traditional account, paraphrased (not quoted from any single translation), after the version at https://www.tibetanbuddhistencyclopedia.com/en/wiki/Padmasambhava%27s_Birth
+- Tulkus: Karmapa prediction letters per the Karmapa Foundation: https://karmapafoundation.eu/about-the-karmapa/karmapas-lineage/ . Fourteenth Dalai Lama search-party account per his official biography: https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/birth-to-exile . Osel Hita Torres: El Pais, June 10, 2009: https://elpais.com/diario/2009/06/10/madrid/1244633059_850215.html . Steven Seagal's 1997 recognition by Penor Rinpoche was announced by the Palyul tradition itself. UVA children's past-life memory research: https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/our-research/children-who-report-memories-of-previous-lives
+- Ramana Maharshi's 1896 death-experience account is as he told it repeatedly at Sri Ramanasramam; dates corroborated here: https://openthemagazine.com/columns/in-the-house-of-ramana-maharshi
+- Eckhart Tolle: quoted from his May 2008 O, The Oprah Magazine interview: https://www.oprah.com/spirit/oprah-talks-to-eckhart-tolle . Byron Katie: quoted from her own tellings, e.g. https://thework.com/2015/04/4-questions-to-change-your-life-an-interview-with-byron-katie-creator-of-the-work/ . U.G. Krishnamurti: from The Natural State, hosted on Wikisource: https://en.wikisource.org/wiki/The_Natural_State ; calamity date corroborated by Encyclopedia.com: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/krishnamurti-u-g
+- Huineng: the woodcutter awakening on hearing the Diamond Sutra is the Platform Sutra tradition's account, as told in Thomas Cleary's translation materials: https://terebess.hu/zen/HuinengCleary.pdf
+
+## Honest notes
+
+- AI-narrated by Tara; this is not a human read-through.
+- Traditional accounts (avatars, Garab Dorje, Padmasambhava, tulku recognitions) are labeled in the audio as the tradition's own account; scholarship is labeled as scholarship.
+- The Three Words that Strike the Vital Point are rendered in our own words, as the episode says.
+- This audio is commentary, not a formal transmission and not a substitute for a teacher.
