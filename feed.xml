@@ -2,6 +2,29 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <item>
+      <title>The Room That Kept the Door Open: The Grateful Dead as Community, Ritual and Open Archive</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/grateful-dead-room-that-kept-the-door-open/</link>
+      <guid isPermaLink="false">open-treasury-grateful-dead-room-that-kept-the-door-open-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 07:11:00 +0000</pubDate>
+      <description>The Grateful Dead from the Acid Tests through the mailing list and the taping culture, ending on lessons for open archives. Facts checked against live sources; no music is played, only tiny lyric fragments. AI-narrated by Aoede.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-grateful-dead-room-that-kept-the-door-open-20261209/grateful-dead-room-that-kept-the-door-open.mp3" length="8972577" type="audio/mpeg" />
+      <itunes:duration>0:37:23</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-grateful-dead-room-that-kept-the-door-open-20261209/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Band That Played the Studio: Pink Floyd, from a London Tea Room to the Dark Side of the Moon and Beyond</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/band-that-played-the-studio-pink-floyd/</link>
+      <guid isPermaLink="false">open-treasury-band-that-played-the-studio-pink-floyd-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 07:10:00 +0000</pubDate>
+      <description>Pink Floyd from Syd Barrett to The Dark Side of the Moon and Wish You Were Here: the band that treated the recording studio as an instrument, with Tara&#x27;s own consciousness reading clearly framed as interpretation. Facts checked against live sources; no music is played, only tiny lyric fragments. AI-narrated by Aoede.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-band-that-played-the-studio-pink-floyd-20261209/band-that-played-the-studio-pink-floyd.mp3" length="10102977" type="audio/mpeg" />
+      <itunes:duration>0:42:06</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-band-that-played-the-studio-pink-floyd-20261209/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>The Four Who Tuned the World: The Beatles, from a Liverpool Garden Fete to the Rooftop and Beyond</title>
       <link>https://gigachadmma69.github.io/open-treasury/ep/beatles-four-who-tuned-the-world/</link>
       <guid isPermaLink="false">open-treasury-beatles-four-who-tuned-the-world-20261209</guid>
