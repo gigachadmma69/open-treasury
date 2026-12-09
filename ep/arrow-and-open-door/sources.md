@@ -1,0 +1,23 @@
+# Sources: The Arrow and the Open Door
+
+- Layzer, Why We Are Free: Consciousness, Free Will and Creativity in a Unified Scientific Worldview. David Layzer; Anthony Aguirre and Bob Doyle, editors. I-Phi Press, Cambridge MA, 2021. Free PDF hosted by the publisher at https://informationphilosopher.com/books/WWaF/WWAF3_Interactive_0417.pdf . The book is in copyright (all rights reserved, the PDF is free to read); quotations are short and attributed. Used: Preface (editors' summary, perfume figure, quotations from Layzer's 1975 article); 'What This Book Is About'; chapter I (Crick, Searle, Wilson, Laplace as quoted); chapter II (physicalism's underlying assumption); chapter VII (life, chance and order, creativity, Robert Layzer's 'How I Write a Poem', Free Will); Afterword (briefly). Not read in detail: chapters III to VI (cosmology, entropy, atomism, quantum measurement). Claims about those come only from the Preface, the Introduction and the author's own summaries.
+- Layzer, 'The Arrow of Time', The Astrophysical Journal 206 (1976). Abstract read at https://doi.org/10.1086/154413 . Used for the four arrows and the statement that 'the widely held view that the Universe is running down' rests on a mistaken assumption. The full paper was not read.
+- Layzer, 'The Arrow of Time', Scientific American, December 1975. Quoted only through the Preface of Why We Are Free and an excerpt page on informationphilosopher.com. The full article was not read.
+- Laplace, 1814. Quoted as Layzer quotes it, from the Truscott and Emory translation of A Philosophical Essay on Probabilities (Dover, 1951), p. 4. The French original was not checked.
+- Pali discourses. Bhikkhu Sujato's English translations, public domain (CC0), retrieved from SuttaCentral: Samyutta Nikaya 36.21 (Sivaka), Anguttara Nikaya 3.61 (Sectarian Tenets), Anguttara Nikaya 4.77 (Unthinkable), Anguttara Nikaya 6.38 (One's Own Volition), Anguttara Nikaya 6.63 (Penetrative), Samyutta Nikaya 12.2 (Analysis), Samyutta Nikaya 12.17 (Kassapa the Naked Ascetic). Pages: https://suttacentral.net/sn36.21/en/sujato and the same pattern for the others. The Pali originals and other translations were not checked. The word 'choices' for the second link is Sujato's choice; others say 'formations'.
+- Nagarjuna, Mulamadhyamakakarika. Sanskrit of chapter 24, verses 14, 18 and 40, read at https://scripture.eden-tan.com/en/middle-way-verses/24/ . Chapter 17, verse 1 Sanskrit read at https://bikashacharya.com/darshanas/madhyamaka/verse-17-01.html . The English renderings are Tara's own. Not checked against Tibetan or Chinese, and not against a printed critical edition of the Sanskrit.
+- Dates and attributions stated from general knowledge, not verified in a source this session: Nagarjuna's rough date; that Loschmidt's objection was addressed to Boltzmann (the Preface names the objection and both men, but the original exchange was not read); the claim that the Nikaya discourses are the oldest layer of Buddhist texts (softened in the script).
+
+## Honest notes
+
+- AI-narrated by Tara; this is not a human listen-through.
+- This is not a reading of Layzer's book; it is Tara's course about one argument from it, built from the free PDF, with short quotations only.
+- Unverified or weak, said plainly: the luck objection and 'many philosophers find that satisfying and many don't' are the course's own framing, with no secondary source read.
+- No secondary literature on Buddhism and free will was consulted. Garfield and Repetti are named as examples of people who have written on this, from general knowledge; no specific work was checked.
+- Nagarjuna's date ('six or seven centuries after the Buddha') is approximate and from general knowledge.
+- The rendering of MMK 17.1, particularly 'kindly mind' for maitra, rests on a word-by-word gloss from a site that could not be confirmed as scholarly.
+- Layzer's chapters III to VI were not read, so statements about the strong cosmological principle and primordial randomness rest on the Introduction, the Preface, and chapters I, II and VII.
+- 'Layzer's cosmological assumptions are a minority position' is the course's reading of the editors' language ('arguably remain under-appreciated'), not a measured claim about acceptance.
+- The claim that 'choices' sit second in the chain follows the standard twelve-link order in SN 12.2, which was read.
+- The claim that Nagarjuna argues a thing with fixed essence could not change or arise, and the framing of the opponent accusation in chapter 24, are from general knowledge of the text, not checked beyond verses 14, 18 and 40.
+- This audio is commentary, not transmission and not a substitute for a teacher.
