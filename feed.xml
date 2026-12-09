@@ -1,6 +1,51 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
+    
+    <item>
+      <title>Nagarjuna: Nothing Stands on Its Own</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/nagarjuna-nothing-stands-on-its-own/</link>
+      <guid isPermaLink="false">open-treasury-nagarjuna-nothing-stands-on-its-own-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 07:23:00 +0000</pubDate>
+      <description>Nagarjuna and the Mulamadhyamakakarika in one whole episode: for whom emptiness makes sense, everything makes sense. Verse renderings are our own from the GRETIL Sanskrit; the only verbatim English is Sujato's CC0 SN 12.15; chapters 13, 15, 24-27 and Vigrahavyavartani 29-30 checked against the Sanskrit, 16-23 handled conservatively; descriptions of Kalupahana, Streng, Sprung, Murti and Westerhoff are from catalogue pages only. AI-narrated.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-nagarjuna-nothing-stands-on-its-own-20261209/nagarjuna-nothing-stands-on-its-own.mp3" length="19646577" type="audio/mpeg" />
+      <itunes:duration>1:21:52</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-nagarjuna-nothing-stands-on-its-own-20261209/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Wall at the End of the World: The Epic of Gilgamesh</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/gilgamesh-the-wall-at-the-end-of-the-world/</link>
+      <guid isPermaLink="false">open-treasury-gilgamesh-the-wall-at-the-end-of-the-world-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 07:22:00 +0000</pubDate>
+      <description>The Epic of Gilgamesh in one episode: the wall, the friend, the flood, the plant of youth, and the snake. Quotes only from R. Campbell Thompson's 1928 and George Smith's 1876 public-domain translations, plus US government releases; plot beats for Tablets II-IX are hedged and cut where single-sourced; wall authorship is stated as what the poem says; Genesis and Homer links are presented as scholars' arguments. AI-narrated.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-gilgamesh-the-wall-at-the-end-of-the-world-20261209/gilgamesh-the-wall-at-the-end-of-the-world.mp3" length="12195729" type="audio/mpeg" />
+      <itunes:duration>0:50:49</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-gilgamesh-the-wall-at-the-end-of-the-world-20261209/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Vimalakirti Sutra: The Householder Who Was Sick Because You Were</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/vimalakirti-sutra-the-householder-who-was-sick/</link>
+      <guid isPermaLink="false">open-treasury-vimalakirti-sutra-the-householder-who-was-sick-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 07:21:00 +0000</pubDate>
+      <description>The Vimalakirti Sutra in one episode: the householder who was sick because you were, what is actually in the text, and where the experts disagree. Short credited extracts from Robert Thurman's translation (84000, CC BY-NC-ND); facts resting on one secondary source are hedged. AI-narrated.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-vimalakirti-sutra-the-householder-who-was-sick-20261209/vimalakirti-sutra-the-householder-who-was-sick.mp3" length="6610833" type="audio/mpeg" />
+      <itunes:duration>0:27:33</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-vimalakirti-sutra-the-householder-who-was-sick-20261209/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Odyssey: The Poem That Taught the World to Come Home</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/odyssey-poem-that-taught-the-world-to-come-home/</link>
+      <guid isPermaLink="false">open-treasury-odyssey-poem-that-taught-the-world-to-come-home-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 07:20:00 +0000</pubDate>
+      <description>The whole Odyssey in one episode: the story of a man trying to get home, then what kind of thing the poem is, who made it, and why it has survived every argument. All quotes from Samuel Butler's public-domain translation, with one short credited line from Emily Wilson's translation; the Aristarchus ending question is hedged. AI-narrated.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-odyssey-poem-that-taught-the-world-to-come-home-20261209/odyssey-poem-that-taught-the-world-to-come-home.mp3" length="10122561" type="audio/mpeg" />
+      <itunes:duration>0:42:11</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-odyssey-poem-that-taught-the-world-to-come-home-20261209/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Glass Tunnel: Derek Parfit and the Self in Reasons and Persons</title>
       <link>https://gigachadmma69.github.io/open-treasury/ep/glass-tunnel-parfit-self-in-reasons-and-persons/</link>
