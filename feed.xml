@@ -2,6 +2,18 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
   <channel>
     <item>
+      <title>The Hut, the Inkstone and the Well</title>
+      <link>https://gigachadmma69.github.io/open-treasury/ep/hut-inkstone-well/</link>
+      <guid isPermaLink="false">open-treasury-hut-inkstone-well-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 06:15:00 +0000</pubDate>
+      <description>In 1212 a failed court musician and shrine heir climbed a mountain south of Kyoto, built a hut ten feet square that fits on two carts, and wrote the shortest great book on impermanence ever written: Kamo no Chomei&#x27;s Hojoki. About a hundred and twenty years later, a courtier turned monk named Kenko sat at an inkstone with nothing to do and wrote Essays in Idleness, a book that says the opposite thing about the same fact: because everything ends, everything is moving. This course reads both hermits against the Buddhist teaching they both claim, follows Chomei&#x27;s famous last page, where he asks whether his love of his own quiet hut is itself an attachment, and ends with a stranger arrival: Leo Tolstoy, in a Russian country house, falling into a well that began as a Buddha legend. Three ways out of the same trap. Which one would you take? AI-narrated, not transmission.</description>
+      <enclosure url="https://op3.dev/e/archive.org/download/open-treasury-hut-inkstone-well-20261209/hut-inkstone-well.mp3" length="16292385" type="audio/mpeg" />
+      <itunes:duration>1:07:53</itunes:duration>
+      <itunes:image href="https://archive.org/download/open-treasury-hut-inkstone-well-20261209/cover.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>The Citadel and the Raft</title>
       <link>https://gigachadmma69.github.io/open-treasury/ep/citadel-and-raft/</link>
       <guid isPermaLink="false">open-treasury-citadel-and-raft-20261209</guid>
