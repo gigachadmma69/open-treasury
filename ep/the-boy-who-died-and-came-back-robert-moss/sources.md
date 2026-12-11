@@ -2,7 +2,7 @@
 
 ## Reading coverage
 
-Parts I and II and selections from Parts III–V of Robert Moss's memoir *The Boy Who Died and Came Back* were read for this course. The poetry and short fiction in *Here, Everything Is Dreaming* were sampled. This corrects the broader reading claim in the audio introduction. The novels and thrillers were not read in full.
+Parts I and II and selections from Parts III–V of Robert Moss's memoir *The Boy Who Died and Came Back* were read for this course. The poetry and short fiction in *Here, Everything Is Dreaming* were sampled. The original release overstated this coverage. The corrected audio removes those claims. The novels and thrillers were not read in full.
 
 ## Works consulted
 
