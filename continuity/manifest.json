@@ -4,6 +4,20 @@
  "generated": "2026-12-27",
  "episodes": [
   {
+   "file": "0450-who-holds-the-wheel.mp3",
+   "guid": "open-treasury-who-holds-the-wheel-20261227",
+   "title": "Who Holds the Wheel?",
+   "pubDate": "Sun, 27 Dec 2026 16:24:34 GMT",
+   "duration": "53:50",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/who-holds-the-wheel/",
+   "bytes": 19906114,
+   "sha256": "049ceb2a00c51cd1914b5ace2a67d743cfb6380347bbcfb61f0233232bc108bf",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/who-holds-the-wheel/who-holds-the-wheel.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/who-holds-the-wheel/who-holds-the-wheel.mp3"
+   ]
+  },
+  {
    "file": "0449-child-in-the-mirror-complete.mp3",
    "guid": "open-treasury-child-in-the-mirror-complete-20261227",
    "title": "The Child in the Mirror: The Tantra of Great Unreified Clear Meaning",
@@ -204,10 +218,10 @@
    "guid": "open-treasury-patrul-complete-20261227",
    "title": "Patrul Rinpoche, for Dream Yogis and Dzogchenpas",
    "pubDate": "Sun, 27 Dec 2026 12:47:04 GMT",
-   "duration": "15:44",
+   "duration": "51:49",
    "page": "https://gigachadmma69.github.io/open-treasury/ep/patrul-complete/",
-   "bytes": 9633489,
-   "sha256": "5bedda525b4e184f3fed2c7aaadac30e1a734eb76412328b1f21911051ab860f",
+   "bytes": 31282362,
+   "sha256": "487e55e090502e266c31aa596b3bcc3901a64d55dfdf4a27d192fafcd4347a49",
    "urls": [
     "https://gigachadmma69.github.io/open-treasury/ep/patrul-complete/patrul-complete.mp3",
     "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/patrul-complete/patrul-complete.mp3"
@@ -358,10 +372,10 @@
    "guid": "open-treasury-rongzom-complete-20261227",
    "title": "Rongzom for Dream Yogis and Dzogchenpas",
    "pubDate": "Sun, 27 Dec 2026 07:28:32 GMT",
-   "duration": "49:45",
+   "duration": "58:20",
    "page": "https://gigachadmma69.github.io/open-treasury/ep/rongzom-complete/",
-   "bytes": 30048173,
-   "sha256": "f44d908209ea92100898320ef70bb8473aab5866011097bb364f2f27a190491c",
+   "bytes": 35191047,
+   "sha256": "db2e9a4761458f98a1d20e0210875c756f698dca03a9f7c2cce491f4bdb4bc56",
    "urls": [
     "https://gigachadmma69.github.io/open-treasury/ep/rongzom-complete/rongzom-complete.mp3",
     "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/rongzom-complete/rongzom-complete.mp3"
