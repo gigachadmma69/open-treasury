@@ -4,6 +4,160 @@
  "generated": "2026-12-27",
  "episodes": [
   {
+   "file": "0480-never-at-rest-one-file.mp3",
+   "guid": "open-treasury-never-at-rest-one-file-20261227",
+   "title": "Never at Rest: the very strange life of Isaac Newton (one file)",
+   "pubDate": "Mon, 28 Dec 2026 03:38:05 GMT",
+   "duration": "49:56",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-one-file/",
+   "bytes": 24105120,
+   "sha256": "462e8c85ea5d27cb407383652557cfcc9042ce9334baecc3bedd0c4b1899e8c7",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-one-file/never-at-rest-one-file.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/never-at-rest-one-file/never-at-rest-one-file.mp3"
+   ]
+  },
+  {
+   "file": "0479-never-at-rest-4-ocean.mp3",
+   "guid": "open-treasury-never-at-rest-4-ocean-20261227",
+   "title": "Never at Rest 4: The Ocean of Truth",
+   "pubDate": "Mon, 28 Dec 2026 03:38:04 GMT",
+   "duration": "10:11",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-4-ocean/",
+   "bytes": 5024672,
+   "sha256": "945443855c2b572288296f2851d7ae21cb69a97ad4c2c0c67d9fd3fc921315a4",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-4-ocean/never-at-rest-4-ocean.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/never-at-rest-4-ocean/never-at-rest-4-ocean.mp3"
+   ]
+  },
+  {
+   "file": "0478-never-at-rest-3-detective.mp3",
+   "guid": "open-treasury-never-at-rest-3-detective-20261227",
+   "title": "Never at Rest 3: The Detective",
+   "pubDate": "Mon, 28 Dec 2026 03:38:03 GMT",
+   "duration": "12:07",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-3-detective/",
+   "bytes": 5952313,
+   "sha256": "386610ead8316d1b1980fedffce0cc204840e260d6d3d9b8a2251488ba591fa3",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-3-detective/never-at-rest-3-detective.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/never-at-rest-3-detective/never-at-rest-3-detective.mp3"
+   ]
+  },
+  {
+   "file": "0477-never-at-rest-2-principia.mp3",
+   "guid": "open-treasury-never-at-rest-2-principia-20261227",
+   "title": "Never at Rest 2: Gold, Heresy and the Principia",
+   "pubDate": "Mon, 28 Dec 2026 03:38:02 GMT",
+   "duration": "14:07",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-2-principia/",
+   "bytes": 6910318,
+   "sha256": "0c7598a6db4a256a3849cbc7ee6514bdd360fcdedd41ca07c9fad40e70f04a7e",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-2-principia/never-at-rest-2-principia.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/never-at-rest-2-principia/never-at-rest-2-principia.mp3"
+   ]
+  },
+  {
+   "file": "0476-never-at-rest-1-boy.mp3",
+   "guid": "open-treasury-never-at-rest-1-boy-20261227",
+   "title": "Never at Rest 1: The Boy Who Was Fit for Nothing",
+   "pubDate": "Mon, 28 Dec 2026 03:38:01 GMT",
+   "duration": "13:29",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-1-boy/",
+   "bytes": 6604109,
+   "sha256": "e586c4746a3a02da6b43b51a13fc14516e7c7fa792ad1ab65c3419eb7e1c7d7f",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/never-at-rest-1-boy/never-at-rest-1-boy.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/never-at-rest-1-boy/never-at-rest-1-boy.mp3"
+   ]
+  },
+  {
+   "file": "0475-wim-hof-dream-yogis-complete.mp3",
+   "guid": "open-treasury-wim-hof-dream-yogis-complete-20261227",
+   "title": "Wim Hof, for Dream Yogis and Dzogchenpas",
+   "pubDate": "Mon, 28 Dec 2026 03:30:06 GMT",
+   "duration": "1:01:39",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/wim-hof-dream-yogis-complete/",
+   "bytes": 37174657,
+   "sha256": "b50663b5f0c00475369856766f8f2f21a9f98bd1c235d5b8bfde9f6732b0c67d",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/wim-hof-dream-yogis-complete/wim-hof-dream-yogis-complete.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/wim-hof-dream-yogis-complete/wim-hof-dream-yogis-complete.mp3"
+   ]
+  },
+  {
+   "file": "0474-four-ages-one-file.mp3",
+   "guid": "open-treasury-four-ages-one-file-20261227",
+   "title": "Four Ages: the history of the modern world in one file",
+   "pubDate": "Mon, 28 Dec 2026 03:21:07 GMT",
+   "duration": "1:04:06",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/four-ages-one-file/",
+   "bytes": 30969272,
+   "sha256": "cb97e8129525ef5167ede9c7296fb6a9dfe2f5b3764791df225d692cd769db76",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/four-ages-one-file/four-ages-one-file.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/four-ages-one-file/four-ages-one-file.mp3"
+   ]
+  },
+  {
+   "file": "0473-four-ages-4-extremes.mp3",
+   "guid": "open-treasury-four-ages-4-extremes-20261227",
+   "title": "Four Ages 4: The Age of Extremes, 1914-1991",
+   "pubDate": "Mon, 28 Dec 2026 03:21:05 GMT",
+   "duration": "15:41",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/four-ages-4-extremes/",
+   "bytes": 7728892,
+   "sha256": "aa6b2a8eb557936fa6e3705f8e1821a02ba7ce1956bda4e4530275b3036ef53b",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/four-ages-4-extremes/four-ages-4-extremes.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/four-ages-4-extremes/four-ages-4-extremes.mp3"
+   ]
+  },
+  {
+   "file": "0472-four-ages-3-empire.mp3",
+   "guid": "open-treasury-four-ages-3-empire-20261227",
+   "title": "Four Ages 3: The Age of Empire, 1875-1914",
+   "pubDate": "Mon, 28 Dec 2026 03:21:04 GMT",
+   "duration": "12:09",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/four-ages-3-empire/",
+   "bytes": 6033653,
+   "sha256": "7af6df1e8698e8d146a08252f03eba921b3af33c551349af5560a9dc9eff256f",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/four-ages-3-empire/four-ages-3-empire.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/four-ages-3-empire/four-ages-3-empire.mp3"
+   ]
+  },
+  {
+   "file": "0471-four-ages-2-capital.mp3",
+   "guid": "open-treasury-four-ages-2-capital-20261227",
+   "title": "Four Ages 2: The Age of Capital, 1848-1875",
+   "pubDate": "Mon, 28 Dec 2026 03:21:03 GMT",
+   "duration": "16:19",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/four-ages-2-capital/",
+   "bytes": 8035594,
+   "sha256": "ae49476602ef709bab0e62313c4b936182375c6480af8edc4c3fd80dc0465e7b",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/four-ages-2-capital/four-ages-2-capital.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/four-ages-2-capital/four-ages-2-capital.mp3"
+   ]
+  },
+  {
+   "file": "0470-four-ages-1-revolution.mp3",
+   "guid": "open-treasury-four-ages-1-revolution-20261227",
+   "title": "Four Ages 1: The Age of Revolution, 1789-1848",
+   "pubDate": "Mon, 28 Dec 2026 03:21:02 GMT",
+   "duration": "19:55",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/four-ages-1-revolution/",
+   "bytes": 9756532,
+   "sha256": "820c3b3b79dcf095599badf7d64d63a7f6f4dd205a5142c66a90c32f6b09f5cb",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/four-ages-1-revolution/four-ages-1-revolution.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/four-ages-1-revolution/four-ages-1-revolution.mp3"
+   ]
+  },
+  {
    "file": "0469-bankei-dream-yogis-complete.mp3",
    "guid": "open-treasury-bankei-dream-yogis-complete-20261227",
    "title": "Bankei, for Dream Yogis and Dzogchenpas",
