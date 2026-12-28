@@ -4,6 +4,370 @@
  "generated": "2026-12-27",
  "episodes": [
   {
+   "file": "0536-stop-scrolling-look-one-file.mp3",
+   "guid": "open-treasury-stop-scrolling-look-one-file-20261227",
+   "title": "Stop Scrolling. Look.: Twenty-nine works of art (one file)",
+   "pubDate": "Mon, 28 Dec 2026 05:40:35 GMT",
+   "duration": "34:52",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-one-file/",
+   "bytes": 16899691,
+   "sha256": "f4dab1f74aad09601dcca75e6a02e8f319cc0ab06321c54eee8ee5bea994d541",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-one-file/stop-scrolling-look-one-file.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/stop-scrolling-look-one-file/stop-scrolling-look-one-file.mp3"
+   ]
+  },
+  {
+   "file": "0535-stop-scrolling-look-6-the-last-five.mp3",
+   "guid": "open-treasury-stop-scrolling-look-6-the-last-five-20261227",
+   "title": "Stop Scrolling. Look. 6: The last five and the big claim",
+   "pubDate": "Mon, 28 Dec 2026 05:40:34 GMT",
+   "duration": "5:54",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-6-the-last-five/",
+   "bytes": 2992838,
+   "sha256": "78f4b9d2dd03185c55a06a84ef012892afd6b1948130bec6df59ba4b1fc2c7f9",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-6-the-last-five/stop-scrolling-look-6-the-last-five.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/stop-scrolling-look-6-the-last-five/stop-scrolling-look-6-the-last-five.mp3"
+   ]
+  },
+  {
+   "file": "0534-stop-scrolling-look-5-eyes-grids-drips.mp3",
+   "guid": "open-treasury-stop-scrolling-look-5-eyes-grids-drips-20261227",
+   "title": "Stop Scrolling. Look. 5: Eyes, grids and drips",
+   "pubDate": "Mon, 28 Dec 2026 05:40:33 GMT",
+   "duration": "5:11",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-5-eyes-grids-drips/",
+   "bytes": 2648968,
+   "sha256": "790002f93025f0fd904e11867ec10436a73439be24e0a3b908269b10a07d220d",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-5-eyes-grids-drips/stop-scrolling-look-5-eyes-grids-drips.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/stop-scrolling-look-5-eyes-grids-drips/stop-scrolling-look-5-eyes-grids-drips.mp3"
+   ]
+  },
+  {
+   "file": "0533-stop-scrolling-look-4-ice-and-beer.mp3",
+   "guid": "open-treasury-stop-scrolling-look-4-ice-and-beer-20261227",
+   "title": "Stop Scrolling. Look. 4: Ice, beer and the cruel century",
+   "pubDate": "Mon, 28 Dec 2026 05:40:32 GMT",
+   "duration": "5:26",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-4-ice-and-beer/",
+   "bytes": 2765157,
+   "sha256": "7cfcf1755c0fec88bfc0d66d1349ee90fa301a3c7f2bf5efe65d5eab76aa41af",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-4-ice-and-beer/stop-scrolling-look-4-ice-and-beer.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/stop-scrolling-look-4-ice-and-beer/stop-scrolling-look-4-ice-and-beer.mp3"
+   ]
+  },
+  {
+   "file": "0532-stop-scrolling-look-3-power-and-lace.mp3",
+   "guid": "open-treasury-stop-scrolling-look-3-power-and-lace-20261227",
+   "title": "Stop Scrolling. Look. 3: Power, lace and one very famous bath",
+   "pubDate": "Mon, 28 Dec 2026 05:40:32 GMT",
+   "duration": "5:28",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-3-power-and-lace/",
+   "bytes": 2778797,
+   "sha256": "80bf3f32d18e2e14fd658acee103c7c604a8d85343f0ffa4836fc15233e3b89b",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-3-power-and-lace/stop-scrolling-look-3-power-and-lace.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/stop-scrolling-look-3-power-and-lace/stop-scrolling-look-3-power-and-lace.mp3"
+   ]
+  },
+  {
+   "file": "0531-stop-scrolling-look-2-snakes-and-saints.mp3",
+   "guid": "open-treasury-stop-scrolling-look-2-snakes-and-saints-20261227",
+   "title": "Stop Scrolling. Look. 2: Snakes, saints and a very tired woman",
+   "pubDate": "Mon, 28 Dec 2026 05:40:31 GMT",
+   "duration": "5:56",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-2-snakes-and-saints/",
+   "bytes": 3002839,
+   "sha256": "fde5dc66280d70d30f5465910d253dfeeaa121e6e0d14e45a0c06c3486d5e706",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-2-snakes-and-saints/stop-scrolling-look-2-snakes-and-saints.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/stop-scrolling-look-2-snakes-and-saints/stop-scrolling-look-2-snakes-and-saints.mp3"
+   ]
+  },
+  {
+   "file": "0530-stop-scrolling-look-1-stone.mp3",
+   "guid": "open-treasury-stop-scrolling-look-1-stone-20261227",
+   "title": "Stop Scrolling. Look. 1: Stone that stares back",
+   "pubDate": "Mon, 28 Dec 2026 05:40:30 GMT",
+   "duration": "6:55",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-1-stone/",
+   "bytes": 3479332,
+   "sha256": "be05f5a7ec63b3324009308307d52de867a07258051c247dc2ad1e5ccdcc3be6",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/stop-scrolling-look-1-stone/stop-scrolling-look-1-stone.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/stop-scrolling-look-1-stone/stop-scrolling-look-1-stone.mp3"
+   ]
+  },
+  {
+   "file": "0529-one-more-rocket-one-file.mp3",
+   "guid": "open-treasury-one-more-rocket-one-file-20261227",
+   "title": "One More Rocket: The early days of SpaceX (one file)",
+   "pubDate": "Mon, 28 Dec 2026 05:40:29 GMT",
+   "duration": "20:43",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-one-file/",
+   "bytes": 10090983,
+   "sha256": "bbbe920821d504359300587bf1a0d2168b31eab4f1d0b38445cea46cfd4e64e2",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-one-file/one-more-rocket-one-file.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/one-more-rocket-one-file/one-more-rocket-one-file.mp3"
+   ]
+  },
+  {
+   "file": "0528-one-more-rocket-5-rocket-that-crumpled.mp3",
+   "guid": "open-treasury-one-more-rocket-5-rocket-that-crumpled-20261227",
+   "title": "One More Rocket 5: The rocket that crumpled",
+   "pubDate": "Mon, 28 Dec 2026 05:40:28 GMT",
+   "duration": "4:22",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-5-rocket-that-crumpled/",
+   "bytes": 2238571,
+   "sha256": "b7086f724a2bdb46642ebae110d5c5958ba8361319d995865f6b9f468c6e8016",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-5-rocket-that-crumpled/one-more-rocket-5-rocket-that-crumpled.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/one-more-rocket-5-rocket-that-crumpled/one-more-rocket-5-rocket-that-crumpled.mp3"
+   ]
+  },
+  {
+   "file": "0527-one-more-rocket-4-one-second.mp3",
+   "guid": "open-treasury-one-more-rocket-4-one-second-20261227",
+   "title": "One More Rocket 4: One second",
+   "pubDate": "Mon, 28 Dec 2026 05:40:27 GMT",
+   "duration": "3:16",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-4-one-second/",
+   "bytes": 1710292,
+   "sha256": "869412e72735b498dd2fe82ad201e76e90c7f2881416a0154af06b9f756bba67",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-4-one-second/one-more-rocket-4-one-second.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/one-more-rocket-4-one-second/one-more-rocket-4-one-second.mp3"
+   ]
+  },
+  {
+   "file": "0526-one-more-rocket-3-two-strikes.mp3",
+   "guid": "open-treasury-one-more-rocket-3-two-strikes-20261227",
+   "title": "One More Rocket 3: Two strikes",
+   "pubDate": "Mon, 28 Dec 2026 05:40:27 GMT",
+   "duration": "3:54",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-3-two-strikes/",
+   "bytes": 2017764,
+   "sha256": "3947fc251e0e98a13cf654ee51d0bd0417efee89bc55960b1ae738515e3083e2",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-3-two-strikes/one-more-rocket-3-two-strikes.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/one-more-rocket-3-two-strikes/one-more-rocket-3-two-strikes.mp3"
+   ]
+  },
+  {
+   "file": "0525-one-more-rocket-2-omelek.mp3",
+   "guid": "open-treasury-one-more-rocket-2-omelek-20261227",
+   "title": "One More Rocket 2: Omelek",
+   "pubDate": "Mon, 28 Dec 2026 05:40:26 GMT",
+   "duration": "4:08",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-2-omelek/",
+   "bytes": 2130066,
+   "sha256": "8c89cdad75c120e6adc4371792ca4cf95c34a0fc6143c6a8598bfaf33a9598ca",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-2-omelek/one-more-rocket-2-omelek.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/one-more-rocket-2-omelek/one-more-rocket-2-omelek.mp3"
+   ]
+  },
+  {
+   "file": "0524-one-more-rocket-1-dye-your-hair.mp3",
+   "guid": "open-treasury-one-more-rocket-1-dye-your-hair-20261227",
+   "title": "One More Rocket 1: Do you dye your hair",
+   "pubDate": "Mon, 28 Dec 2026 05:40:25 GMT",
+   "duration": "5:01",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-1-dye-your-hair/",
+   "bytes": 2553836,
+   "sha256": "7ad4276701f01d08e562e6176a7d319a223553d0ca301f1064e54cf8e7f05d8f",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/one-more-rocket-1-dye-your-hair/one-more-rocket-1-dye-your-hair.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/one-more-rocket-1-dye-your-hair/one-more-rocket-1-dye-your-hair.mp3"
+   ]
+  },
+  {
+   "file": "0523-five-of-clubs-one-file.mp3",
+   "guid": "open-treasury-five-of-clubs-one-file-20261227",
+   "title": "The Five of Clubs: A story about memory (one file)",
+   "pubDate": "Mon, 28 Dec 2026 05:23:20 GMT",
+   "duration": "27:09",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-one-file/",
+   "bytes": 13183056,
+   "sha256": "777d5a83d9883a9e5324388f217615cf4a38b6cb03e9cfbf26e3e1e511b27f7d",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-one-file/five-of-clubs-one-file.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/five-of-clubs-one-file/five-of-clubs-one-file.mp3"
+   ]
+  },
+  {
+   "file": "0522-five-of-clubs-5-under-the-lights.mp3",
+   "guid": "open-treasury-five-of-clubs-5-under-the-lights-20261227",
+   "title": "The Five of Clubs 5: Under the lights",
+   "pubDate": "Mon, 28 Dec 2026 05:23:19 GMT",
+   "duration": "5:58",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-5-under-the-lights/",
+   "bytes": 3016943,
+   "sha256": "2d9d109e000562c843f095a9c9b57237a48669c05237526a039e9d4a51844997",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-5-under-the-lights/five-of-clubs-5-under-the-lights.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/five-of-clubs-5-under-the-lights/five-of-clubs-5-under-the-lights.mp3"
+   ]
+  },
+  {
+   "file": "0521-five-of-clubs-4-ok-plateau.mp3",
+   "guid": "open-treasury-five-of-clubs-4-ok-plateau-20261227",
+   "title": "The Five of Clubs 4: The O K plateau",
+   "pubDate": "Mon, 28 Dec 2026 05:23:18 GMT",
+   "duration": "4:19",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-4-ok-plateau/",
+   "bytes": 2223879,
+   "sha256": "9fe52c7f63ad2da13a06bc6a7dc3356bf6aa00f4b19c601de9f1c50db65a3936",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-4-ok-plateau/five-of-clubs-4-ok-plateau.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/five-of-clubs-4-ok-plateau/five-of-clubs-4-ok-plateau.mp3"
+   ]
+  },
+  {
+   "file": "0520-five-of-clubs-3-olympics.mp3",
+   "guid": "open-treasury-five-of-clubs-3-olympics-20261227",
+   "title": "The Five of Clubs 3: The olympics of the mind",
+   "pubDate": "Mon, 28 Dec 2026 05:23:17 GMT",
+   "duration": "5:17",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-3-olympics/",
+   "bytes": 2686826,
+   "sha256": "71f125c3ac66fe2888087bd652d649f422ac820f93409bbc0bf2b1d2f0add77d",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-3-olympics/five-of-clubs-3-olympics.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/five-of-clubs-3-olympics/five-of-clubs-3-olympics.mp3"
+   ]
+  },
+  {
+   "file": "0519-five-of-clubs-2-the-house.mp3",
+   "guid": "open-treasury-five-of-clubs-2-the-house-20261227",
+   "title": "The Five of Clubs 2: The house you grew up in",
+   "pubDate": "Mon, 28 Dec 2026 05:23:16 GMT",
+   "duration": "6:07",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-2-the-house/",
+   "bytes": 3087554,
+   "sha256": "3c12b07cca30d42713affdf5334d5b865bcb9d4c4736e2b06e34d4b000158b1e",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-2-the-house/five-of-clubs-2-the-house.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/five-of-clubs-2-the-house/five-of-clubs-2-the-house.mp3"
+   ]
+  },
+  {
+   "file": "0518-five-of-clubs-1-out-of-the-rubble.mp3",
+   "guid": "open-treasury-five-of-clubs-1-out-of-the-rubble-20261227",
+   "title": "The Five of Clubs 1: The man who came out of the rubble",
+   "pubDate": "Mon, 28 Dec 2026 05:23:15 GMT",
+   "duration": "5:26",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-1-out-of-the-rubble/",
+   "bytes": 2757181,
+   "sha256": "a4490a9b16cbd7b06c8e310e8c97b563796fde3662f81f6752cf6116ee0f33f4",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/five-of-clubs-1-out-of-the-rubble/five-of-clubs-1-out-of-the-rubble.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/five-of-clubs-1-out-of-the-rubble/five-of-clubs-1-out-of-the-rubble.mp3"
+   ]
+  },
+  {
+   "file": "0517-glad-to-have-known-you-one-file.mp3",
+   "guid": "open-treasury-glad-to-have-known-you-one-file-20261227",
+   "title": "Gentlemen, I'm Glad to Have Known You: A story of rocket fuel (one file)",
+   "pubDate": "Mon, 28 Dec 2026 05:23:14 GMT",
+   "duration": "37:17",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-one-file/",
+   "bytes": 18070496,
+   "sha256": "a2bd9b65e49aabcc74910c380d82b2ddd6b10f43709351b0f2dfee60f513a523",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-one-file/glad-to-have-known-you-one-file.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/glad-to-have-known-you-one-file/glad-to-have-known-you-one-file.mp3"
+   ]
+  },
+  {
+   "file": "0516-glad-to-have-known-you-6-heroic-age.mp3",
+   "guid": "open-treasury-glad-to-have-known-you-6-heroic-age-20261227",
+   "title": "Glad to Have Known You 6: The heroic age",
+   "pubDate": "Mon, 28 Dec 2026 05:23:14 GMT",
+   "duration": "5:49",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-6-heroic-age/",
+   "bytes": 2962528,
+   "sha256": "98e6ed6289f74df8a8daf574030efc6f463c57eb0f46baf02456b3564162eec1",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-6-heroic-age/glad-to-have-known-you-6-heroic-age.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/glad-to-have-known-you-6-heroic-age/glad-to-have-known-you-6-heroic-age.mp3"
+   ]
+  },
+  {
+   "file": "0515-glad-to-have-known-you-5-isolde.mp3",
+   "guid": "open-treasury-glad-to-have-known-you-5-isolde-20261227",
+   "title": "Glad to Have Known You 5: Isolde",
+   "pubDate": "Mon, 28 Dec 2026 05:23:13 GMT",
+   "duration": "5:48",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-5-isolde/",
+   "bytes": 2952351,
+   "sha256": "01a4453156087503bd5cf0d29572713762286f0e008cf9ed1b66fae18582c6a6",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-5-isolde/glad-to-have-known-you-5-isolde.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/glad-to-have-known-you-5-isolde/glad-to-have-known-you-5-isolde.mp3"
+   ]
+  },
+  {
+   "file": "0514-glad-to-have-known-you-4-boron-booboo.mp3",
+   "guid": "open-treasury-glad-to-have-known-you-4-boron-booboo-20261227",
+   "title": "Glad to Have Known You 4: The boron booboo",
+   "pubDate": "Mon, 28 Dec 2026 05:23:12 GMT",
+   "duration": "5:49",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-4-boron-booboo/",
+   "bytes": 2959465,
+   "sha256": "b4db4e876a619240dffd5a56e4e910c91679a9f574ca60cdbf3994f9660dc67b",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-4-boron-booboo/glad-to-have-known-you-4-boron-booboo.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/glad-to-have-known-you-4-boron-booboo/glad-to-have-known-you-4-boron-booboo.mp3"
+   ]
+  },
+  {
+   "file": "0513-glad-to-have-known-you-3-running-shoes.mp3",
+   "guid": "open-treasury-glad-to-have-known-you-3-running-shoes-20261227",
+   "title": "Glad to Have Known You 3: Running shoes",
+   "pubDate": "Mon, 28 Dec 2026 05:23:11 GMT",
+   "duration": "6:26",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-3-running-shoes/",
+   "bytes": 3253447,
+   "sha256": "323972fc40681b9a30a048d073f1e391381f163da56c3260018362962b80efb0",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-3-running-shoes/glad-to-have-known-you-3-running-shoes.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/glad-to-have-known-you-3-running-shoes/glad-to-have-known-you-3-running-shoes.mp3"
+   ]
+  },
+  {
+   "file": "0512-glad-to-have-known-you-2-the-acid.mp3",
+   "guid": "open-treasury-glad-to-have-known-you-2-the-acid-20261227",
+   "title": "Glad to Have Known You 2: The acid",
+   "pubDate": "Mon, 28 Dec 2026 05:23:10 GMT",
+   "duration": "6:23",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-2-the-acid/",
+   "bytes": 3236908,
+   "sha256": "c1fde8619e942dd6e3b061fc288831d7d0000e66064b692256f48bb037b5a722",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-2-the-acid/glad-to-have-known-you-2-the-acid.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/glad-to-have-known-you-2-the-acid/glad-to-have-known-you-2-the-acid.mp3"
+   ]
+  },
+  {
+   "file": "0511-glad-to-have-known-you-1-suicide-squad.mp3",
+   "guid": "open-treasury-glad-to-have-known-you-1-suicide-squad-20261227",
+   "title": "Glad to Have Known You 1: The suicide squad",
+   "pubDate": "Mon, 28 Dec 2026 05:23:09 GMT",
+   "duration": "7:00",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-1-suicide-squad/",
+   "bytes": 3529530,
+   "sha256": "ad274ddf5b3c757f6f08e646c49c6a30d60f245c9d32369d859865589fb19b49",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/glad-to-have-known-you-1-suicide-squad/glad-to-have-known-you-1-suicide-squad.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/glad-to-have-known-you-1-suicide-squad/glad-to-have-known-you-1-suicide-squad.mp3"
+   ]
+  },
+  {
    "file": "0510-isnt-it-fun-one-file.mp3",
    "guid": "open-treasury-isnt-it-fun-one-file-20261227",
    "title": "Isn't It Fun? The life of Richard Feynman (one file)",
