@@ -4,6 +4,538 @@
  "generated": "2026-12-27",
  "episodes": [
   {
+   "file": "0583-khenpo-the-singing-yogi.mp3",
+   "guid": "open-treasury-khenpo-the-singing-yogi-20261227",
+   "title": "The Singing Yogi: Khenpo Tsultrim Gyamtso",
+   "pubDate": "Tue, 29 Dec 2026 06:42:41 GMT",
+   "duration": "6:27",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/khenpo-the-singing-yogi/",
+   "bytes": 3100843,
+   "sha256": "d363e5ea42ea4f25b4800003b59cbc91a9dca120c94f236891ec1d9aa722a7f7",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/khenpo-the-singing-yogi/khenpo-the-singing-yogi.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/khenpo-the-singing-yogi/khenpo-the-singing-yogi.mp3"
+   ]
+  },
+  {
+   "file": "0582-progressive-stages-five-rooms.mp3",
+   "guid": "open-treasury-progressive-stages-five-rooms-20261227",
+   "title": "Five Rooms: Progressive Stages of Meditation on Emptiness",
+   "pubDate": "Tue, 29 Dec 2026 06:42:40 GMT",
+   "duration": "5:06",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/progressive-stages-five-rooms/",
+   "bytes": 2457244,
+   "sha256": "59df78770a2ddd697821a3cdf1d5983ecc382cc9a85bcb250d8a0cf09ec8b4cc",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/progressive-stages-five-rooms/progressive-stages-five-rooms.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/progressive-stages-five-rooms/progressive-stages-five-rooms.mp3"
+   ]
+  },
+  {
+   "file": "0581-delson-armstrong-down-from-the-pedestal.mp3",
+   "guid": "open-treasury-delson-armstrong-down-from-the-pedestal-20261227",
+   "title": "Down From the Pedestal: Delson Armstrong",
+   "pubDate": "Tue, 29 Dec 2026 06:34:26 GMT",
+   "duration": "5:49",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/delson-armstrong-down-from-the-pedestal/",
+   "bytes": 2794127,
+   "sha256": "e8e39fe9a86dabd9a3a09a49c47fec1c42a1e1f760415a11538cf14ba049cb7b",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/delson-armstrong-down-from-the-pedestal/delson-armstrong-down-from-the-pedestal.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/delson-armstrong-down-from-the-pedestal/delson-armstrong-down-from-the-pedestal.mp3"
+   ]
+  },
+  {
+   "file": "0580-hongzhi-for-dream-yogis.mp3",
+   "guid": "open-treasury-hongzhi-for-dream-yogis-20261227",
+   "title": "Hongzhi, for Dream Yogis and Dzogchenpas",
+   "pubDate": "Tue, 29 Dec 2026 06:34:25 GMT",
+   "duration": "41:43",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/hongzhi-for-dream-yogis/",
+   "bytes": 25215943,
+   "sha256": "2cbd6bc9fe74578f0c4d5ad58699ed7cac7b4facce87d999415565e33a45a7c1",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/hongzhi-for-dream-yogis/hongzhi-for-dream-yogis.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/hongzhi-for-dream-yogis/hongzhi-for-dream-yogis.mp3"
+   ]
+  },
+  {
+   "file": "0579-hello-anxiety-mingyur-and-tworkov.mp3",
+   "guid": "open-treasury-hello-anxiety-mingyur-and-tworkov-20261227",
+   "title": "Hello, Anxiety: Mingyur Rinpoche and Helen Tworkov",
+   "pubDate": "Tue, 29 Dec 2026 06:34:24 GMT",
+   "duration": "5:53",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/hello-anxiety-mingyur-and-tworkov/",
+   "bytes": 2831831,
+   "sha256": "3ac1f0fe56932a15a962fba3a2fb6e025327aa178f05351b3d258ebe41d58924",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/hello-anxiety-mingyur-and-tworkov/hello-anxiety-mingyur-and-tworkov.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/hello-anxiety-mingyur-and-tworkov/hello-anxiety-mingyur-and-tworkov.mp3"
+   ]
+  },
+  {
+   "file": "0578-dongshan-for-dream-yogis.mp3",
+   "guid": "open-treasury-dongshan-for-dream-yogis-20261227",
+   "title": "Dongshan, for Dream Yogis and Dzogchenpas",
+   "pubDate": "Tue, 29 Dec 2026 06:34:23 GMT",
+   "duration": "45:47",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/dongshan-for-dream-yogis/",
+   "bytes": 27652812,
+   "sha256": "cb0caabdce221b58c225ca83c2f4d80e61a6ae6a5d755e8f8640c3c9f091ffa0",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/dongshan-for-dream-yogis/dongshan-for-dream-yogis.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/dongshan-for-dream-yogis/dongshan-for-dream-yogis.mp3"
+   ]
+  },
+  {
+   "file": "0577-babaji-you-are-hindu-now-in-love-with-the-world.mp3",
+   "guid": "open-treasury-babaji-you-are-hindu-now-in-love-with-the-world-20261227",
+   "title": "Babaji, You Are Hindu Now: In Love with the World",
+   "pubDate": "Tue, 29 Dec 2026 06:25:19 GMT",
+   "duration": "7:38",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/babaji-you-are-hindu-now-in-love-with-the-world/",
+   "bytes": 3671329,
+   "sha256": "13a146e20544be4e292bf1d855bbb7b66d8d94484df53a9d6f6841184c1e909c",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/babaji-you-are-hindu-now-in-love-with-the-world/babaji-you-are-hindu-now-in-love-with-the-world.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/babaji-you-are-hindu-now-in-love-with-the-world/babaji-you-are-hindu-now-in-love-with-the-world.mp3"
+   ]
+  },
+  {
+   "file": "0576-polishing-a-brick-mazu.mp3",
+   "guid": "open-treasury-polishing-a-brick-mazu-20261227",
+   "title": "Polishing a Brick: Mazu the Horse Master, for Dream Yogis and Dzogchenpas",
+   "pubDate": "Tue, 29 Dec 2026 06:25:18 GMT",
+   "duration": "43:02",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/polishing-a-brick-mazu/",
+   "bytes": 26015884,
+   "sha256": "3616ac22f9091adfcccf55abcccf0daa5d78bc420594f8877aef0783a81ee4b6",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/polishing-a-brick-mazu/polishing-a-brick-mazu.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/polishing-a-brick-mazu/polishing-a-brick-mazu.mp3"
+   ]
+  },
+  {
+   "file": "0575-is-this-a-dream-sweep.mp3",
+   "guid": "open-treasury-is-this-a-dream-sweep-20261227",
+   "title": "Is This a Dream? A Sweep Through Philosophy, for Dream Yogis and Dzogchenpas",
+   "pubDate": "Tue, 29 Dec 2026 06:13:40 GMT",
+   "duration": "56:47",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/is-this-a-dream-sweep/",
+   "bytes": 34254732,
+   "sha256": "c57b2e2f15e4b0f81026118b2411305d579d5d08772f3fa671702e283d90774c",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/is-this-a-dream-sweep/is-this-a-dream-sweep.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/is-this-a-dream-sweep/is-this-a-dream-sweep.mp3"
+   ]
+  },
+  {
+   "file": "0574-dustin-diperna-drill-to-water.mp3",
+   "guid": "open-treasury-dustin-diperna-drill-to-water-20261227",
+   "title": "Drill to Water: Dustin DiPerna",
+   "pubDate": "Tue, 29 Dec 2026 06:04:20 GMT",
+   "duration": "5:39",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/dustin-diperna-drill-to-water/",
+   "bytes": 2716716,
+   "sha256": "a8df61cf302356050f398a6b68fe23e7a64d8a773b736634765b26229742b8c3",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/dustin-diperna-drill-to-water/dustin-diperna-drill-to-water.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/dustin-diperna-drill-to-water/dustin-diperna-drill-to-water.mp3"
+   ]
+  },
+  {
+   "file": "0573-richard-tarnas-the-man-who-built-the-horse.mp3",
+   "guid": "open-treasury-richard-tarnas-the-man-who-built-the-horse-20261227",
+   "title": "The Man Who Built the Horse: Richard Tarnas",
+   "pubDate": "Tue, 29 Dec 2026 06:04:19 GMT",
+   "duration": "6:30",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/richard-tarnas-the-man-who-built-the-horse/",
+   "bytes": 3124861,
+   "sha256": "0049c874e93401faf8e017d498c0f7a2ba18ea12cc6aba1d91d366651c9d1ac6",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/richard-tarnas-the-man-who-built-the-horse/richard-tarnas-the-man-who-built-the-horse.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/richard-tarnas-the-man-who-built-the-horse/richard-tarnas-the-man-who-built-the-horse.mp3"
+   ]
+  },
+  {
+   "file": "0572-trojan-horse-passion-of-the-western-mind.mp3",
+   "guid": "open-treasury-trojan-horse-passion-of-the-western-mind-20261227",
+   "title": "The Trojan Horse: The Passion of the Western Mind",
+   "pubDate": "Tue, 29 Dec 2026 05:52:52 GMT",
+   "duration": "7:32",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/trojan-horse-passion-of-the-western-mind/",
+   "bytes": 3619346,
+   "sha256": "b09527c2ddebc528295a68309c0736e75bb089284687dc39e6df81da9ae7f656",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/trojan-horse-passion-of-the-western-mind/trojan-horse-passion-of-the-western-mind.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/trojan-horse-passion-of-the-western-mind/trojan-horse-passion-of-the-western-mind.mp3"
+   ]
+  },
+  {
+   "file": "0571-rob-burbea-red-crocs.mp3",
+   "guid": "open-treasury-rob-burbea-red-crocs-20261227",
+   "title": "Red Crocs by the Library Door: Rob Burbea",
+   "pubDate": "Tue, 29 Dec 2026 05:52:51 GMT",
+   "duration": "7:15",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/rob-burbea-red-crocs/",
+   "bytes": 3482569,
+   "sha256": "80ed693410e51ce1fbeb24f3cfe39267c78b7d5176149ff3405904c80387f4f1",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/rob-burbea-red-crocs/rob-burbea-red-crocs.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/rob-burbea-red-crocs/rob-burbea-red-crocs.mp3"
+   ]
+  },
+  {
+   "file": "0570-leigh-brasington-the-stubborn-student.mp3",
+   "guid": "open-treasury-leigh-brasington-the-stubborn-student-20261227",
+   "title": "Leigh Brasington: The Stubborn Student",
+   "pubDate": "Tue, 29 Dec 2026 05:42:08 GMT",
+   "duration": "5:42",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/leigh-brasington-the-stubborn-student/",
+   "bytes": 2744763,
+   "sha256": "00b4ff445fe86ec89822d81fa2c71ff1ce850f60184b585c4edd181247221160",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/leigh-brasington-the-stubborn-student/leigh-brasington-the-stubborn-student.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/leigh-brasington-the-stubborn-student/leigh-brasington-the-stubborn-student.mp3"
+   ]
+  },
+  {
+   "file": "0569-pleasure-and-do-nothing-else-right-concentration.mp3",
+   "guid": "open-treasury-pleasure-and-do-nothing-else-right-concentration-20261227",
+   "title": "Pleasure, and Do Nothing Else: Right Concentration",
+   "pubDate": "Tue, 29 Dec 2026 05:42:07 GMT",
+   "duration": "6:15",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/pleasure-and-do-nothing-else-right-concentration/",
+   "bytes": 3005934,
+   "sha256": "e8ec4d8672fbdc14b298ae29af0480dc8022e300244853d869877464f5fb02c4",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/pleasure-and-do-nothing-else-right-concentration/pleasure-and-do-nothing-else-right-concentration.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/pleasure-and-do-nothing-else-right-concentration/pleasure-and-do-nothing-else-right-concentration.mp3"
+   ]
+  },
+  {
+   "file": "0568-tucker-peck-sanity-first.mp3",
+   "guid": "open-treasury-tucker-peck-sanity-first-20261227",
+   "title": "Sanity First, Then Sainthood: Tucker Peck",
+   "pubDate": "Tue, 29 Dec 2026 05:42:06 GMT",
+   "duration": "6:14",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/tucker-peck-sanity-first/",
+   "bytes": 2999764,
+   "sha256": "803d7feff3de95f63ca81225d0dbb5e1518696e6ac03108c3739b6692a362968",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/tucker-peck-sanity-first/tucker-peck-sanity-first.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/tucker-peck-sanity-first/tucker-peck-sanity-first.mp3"
+   ]
+  },
+  {
+   "file": "0567-big-drum-mahasi-sayadaw.mp3",
+   "guid": "open-treasury-big-drum-mahasi-sayadaw-20261227",
+   "title": "The Big Drum: Mahasi Sayadaw",
+   "pubDate": "Tue, 29 Dec 2026 05:32:02 GMT",
+   "duration": "6:18",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/big-drum-mahasi-sayadaw/",
+   "bytes": 3030663,
+   "sha256": "9b4717a2026613e5d165a8533efd7c7eed7733491cbfe93cf897cb31be0973a2",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/big-drum-mahasi-sayadaw/big-drum-mahasi-sayadaw.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/big-drum-mahasi-sayadaw/big-drum-mahasi-sayadaw.mp3"
+   ]
+  },
+  {
+   "file": "0566-rising-falling-practical-insight-meditation.mp3",
+   "guid": "open-treasury-rising-falling-practical-insight-meditation-20261227",
+   "title": "Rising, Falling: Practical Insight Meditation",
+   "pubDate": "Tue, 29 Dec 2026 05:32:01 GMT",
+   "duration": "7:03",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/rising-falling-practical-insight-meditation/",
+   "bytes": 3386952,
+   "sha256": "41f557ea8484c267ca5550210c0ab0d0e5f53c3da03b0b8f82de3c043c8bf637",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/rising-falling-practical-insight-meditation/rising-falling-practical-insight-meditation.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/rising-falling-practical-insight-meditation/rising-falling-practical-insight-meditation.mp3"
+   ]
+  },
+  {
+   "file": "0565-great-stream-enterer-daniel-ingram.mp3",
+   "guid": "open-treasury-great-stream-enterer-daniel-ingram-20261227",
+   "title": "The Great Stream Enterer: Daniel Ingram",
+   "pubDate": "Tue, 29 Dec 2026 05:32:00 GMT",
+   "duration": "7:50",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/great-stream-enterer-daniel-ingram/",
+   "bytes": 3764217,
+   "sha256": "17de175dd2cc4455f250861fdef432e79dac2658316db8ae2bd38e46637bea19",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/great-stream-enterer-daniel-ingram/great-stream-enterer-daniel-ingram.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/great-stream-enterer-daniel-ingram/great-stream-enterer-daniel-ingram.mp3"
+   ]
+  },
+  {
+   "file": "0564-book-that-draws-the-dark-night-mctb.mp3",
+   "guid": "open-treasury-book-that-draws-the-dark-night-mctb-20261227",
+   "title": "The Book That Draws the Dark Night: MCTB",
+   "pubDate": "Tue, 29 Dec 2026 05:22:01 GMT",
+   "duration": "9:00",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/book-that-draws-the-dark-night-mctb/",
+   "bytes": 4329267,
+   "sha256": "c985b6eb44714db5b63c46e45be45c711394ba15262d2d60941ba99079f29dca",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/book-that-draws-the-dark-night-mctb/book-that-draws-the-dark-night-mctb.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/book-that-draws-the-dark-night-mctb/book-that-draws-the-dark-night-mctb.mp3"
+   ]
+  },
+  {
+   "file": "0563-who-invented-interest.mp3",
+   "guid": "open-treasury-who-invented-interest-20261227",
+   "title": "Who Invented Interest?",
+   "pubDate": "Tue, 29 Dec 2026 05:13:11 GMT",
+   "duration": "31:41",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/who-invented-interest/",
+   "bytes": 15209704,
+   "sha256": "e4c4b95f44d26521b9a1960ddbe1f973ad7bea1eeca97a55f5f2a808caa52469",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/who-invented-interest/who-invented-interest.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/who-invented-interest/who-invented-interest.mp3"
+   ]
+  },
+  {
+   "file": "0562-bulking-to-infinity-frank-yang.mp3",
+   "guid": "open-treasury-bulking-to-infinity-frank-yang-20261227",
+   "title": "Bulking to Infinity: Frank Yang",
+   "pubDate": "Tue, 29 Dec 2026 05:13:10 GMT",
+   "duration": "8:40",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/bulking-to-infinity-frank-yang/",
+   "bytes": 4162617,
+   "sha256": "7036880cfe027000e01595ce113150efb05bb44414998e0dc7a3e6601be6a3af",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/bulking-to-infinity-frank-yang/bulking-to-infinity-frank-yang.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/bulking-to-infinity-frank-yang/bulking-to-infinity-frank-yang.mp3"
+   ]
+  },
+  {
+   "file": "0561-what-the-buddha-taught-come-and-see.mp3",
+   "guid": "open-treasury-what-the-buddha-taught-come-and-see-20261227",
+   "title": "What the Buddha Taught: Come and see",
+   "pubDate": "Tue, 29 Dec 2026 05:05:27 GMT",
+   "duration": "10:10",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/what-the-buddha-taught-come-and-see/",
+   "bytes": 4881741,
+   "sha256": "9267931afe2d63d8f88e0332181cabd41790072ba383b2043e4c06bfb8adaa22",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/what-the-buddha-taught-come-and-see/what-the-buddha-taught-come-and-see.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/what-the-buddha-taught-come-and-see/what-the-buddha-taught-come-and-see.mp3"
+   ]
+  },
+  {
+   "file": "0560-culadasa-the-mapmaker.mp3",
+   "guid": "open-treasury-culadasa-the-mapmaker-20261227",
+   "title": "Culadasa: The mapmaker",
+   "pubDate": "Tue, 29 Dec 2026 05:05:27 GMT",
+   "duration": "10:26",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/culadasa-the-mapmaker/",
+   "bytes": 5017227,
+   "sha256": "9da9589d8381c55866cf174642e5681661b6bd44b0c21107a62c557bbb9cecef",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/culadasa-the-mapmaker/culadasa-the-mapmaker.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/culadasa-the-mapmaker/culadasa-the-mapmaker.mp3"
+   ]
+  },
+  {
+   "file": "0559-the-mind-illuminated-wandering-mind.mp3",
+   "guid": "open-treasury-the-mind-illuminated-wandering-mind-20261227",
+   "title": "The Mind Illuminated: A map for the wandering mind",
+   "pubDate": "Tue, 29 Dec 2026 05:05:26 GMT",
+   "duration": "11:52",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/the-mind-illuminated-wandering-mind/",
+   "bytes": 5698488,
+   "sha256": "973f388ff4672944f9d170da8689dfe3068c9773f66a85deb52ef8eafb6d8edd",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/the-mind-illuminated-wandering-mind/the-mind-illuminated-wandering-mind.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/the-mind-illuminated-wandering-mind/the-mind-illuminated-wandering-mind.mp3"
+   ]
+  },
+  {
+   "file": "0558-steve-taylor-bass-player-awakening.mp3",
+   "guid": "open-treasury-steve-taylor-bass-player-awakening-20261227",
+   "title": "Steve Taylor: The bass player who studied awakening",
+   "pubDate": "Tue, 29 Dec 2026 04:51:21 GMT",
+   "duration": "11:41",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/steve-taylor-bass-player-awakening/",
+   "bytes": 5612348,
+   "sha256": "6c3700ff8640070820c3ad58567e2d108d39fa1254c1b3d8247eda40f8903c65",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/steve-taylor-bass-player-awakening/steve-taylor-bass-player-awakening.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/steve-taylor-bass-player-awakening/steve-taylor-bass-player-awakening.mp3"
+   ]
+  },
+  {
+   "file": "0557-the-calm-center-steve-taylor.mp3",
+   "guid": "open-treasury-the-calm-center-steve-taylor-20261227",
+   "title": "The Calm Center: Steve Taylor",
+   "pubDate": "Tue, 29 Dec 2026 04:51:20 GMT",
+   "duration": "11:15",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/the-calm-center-steve-taylor/",
+   "bytes": 5406712,
+   "sha256": "1bcb75268f5c2748fd1cd29af7e39f31ba6ef5c6e746e5b7e2e0ac56ee16907f",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/the-calm-center-steve-taylor/the-calm-center-steve-taylor.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/the-calm-center-steve-taylor/the-calm-center-steve-taylor.mp3"
+   ]
+  },
+  {
+   "file": "0556-the-man-in-the-beige-eckhart-tolle.mp3",
+   "guid": "open-treasury-the-man-in-the-beige-eckhart-tolle-20261227",
+   "title": "The Man in the Beige: Eckhart Tolle",
+   "pubDate": "Tue, 29 Dec 2026 04:51:19 GMT",
+   "duration": "14:33",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/the-man-in-the-beige-eckhart-tolle/",
+   "bytes": 6992292,
+   "sha256": "e9c6ea3a44d3be8e85d40eaf37d38c82be93dc8f7109255d517194ce9098a66c",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/the-man-in-the-beige-eckhart-tolle/the-man-in-the-beige-eckhart-tolle.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/the-man-in-the-beige-eckhart-tolle/the-man-in-the-beige-eckhart-tolle.mp3"
+   ]
+  },
+  {
+   "file": "0555-rough-by-nature-brother-lawrence.mp3",
+   "guid": "open-treasury-rough-by-nature-brother-lawrence-20261227",
+   "title": "Rough by Nature: Brother Lawrence",
+   "pubDate": "Tue, 29 Dec 2026 04:51:19 GMT",
+   "duration": "11:05",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/rough-by-nature-brother-lawrence/",
+   "bytes": 5324483,
+   "sha256": "2600145fd2d40790943ce6967fe622ca7dacdc09211ade89b30c1d4de063a7b6",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/rough-by-nature-brother-lawrence/rough-by-nature-brother-lawrence.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/rough-by-nature-brother-lawrence/rough-by-nature-brother-lawrence.mp3"
+   ]
+  },
+  {
+   "file": "0554-practice-of-the-presence-of-god.mp3",
+   "guid": "open-treasury-practice-of-the-presence-of-god-20261227",
+   "title": "In the Noise and Clatter: The Practice of the Presence of God",
+   "pubDate": "Tue, 29 Dec 2026 04:51:18 GMT",
+   "duration": "14:56",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/practice-of-the-presence-of-god/",
+   "bytes": 7172698,
+   "sha256": "d7f9d51ca68f6d17d4c064e8dc4423c66493b56ba8b4b4b0c08e545dcd140910",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/practice-of-the-presence-of-god/practice-of-the-presence-of-god.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/practice-of-the-presence-of-god/practice-of-the-presence-of-god.mp3"
+   ]
+  },
+  {
+   "file": "0553-rupert-spira-hands-on-the-carpet.mp3",
+   "guid": "open-treasury-rupert-spira-hands-on-the-carpet-20261227",
+   "title": "Place Your Hands on the Carpet: Rupert Spira",
+   "pubDate": "Tue, 29 Dec 2026 04:51:17 GMT",
+   "duration": "21:17",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/rupert-spira-hands-on-the-carpet/",
+   "bytes": 10223798,
+   "sha256": "222b88ac64e0140e1aacc38c3360cf97f4106ef7dec67c02b4fa1117e6ce7544",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/rupert-spira-hands-on-the-carpet/rupert-spira-hands-on-the-carpet.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/rupert-spira-hands-on-the-carpet/rupert-spira-hands-on-the-carpet.mp3"
+   ]
+  },
+  {
+   "file": "0552-sit-soft-stephan-bodian.mp3",
+   "guid": "open-treasury-sit-soft-stephan-bodian-20261227",
+   "title": "Sit Soft: Stephan Bodian",
+   "pubDate": "Tue, 29 Dec 2026 04:39:35 GMT",
+   "duration": "13:42",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/sit-soft-stephan-bodian/",
+   "bytes": 6580768,
+   "sha256": "95b3f6b21d949a48ebb5a3102586d8416096ea6a5602749767dc13a40c194480",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/sit-soft-stephan-bodian/sit-soft-stephan-bodian.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/sit-soft-stephan-bodian/sit-soft-stephan-bodian.mp3"
+   ]
+  },
+  {
+   "file": "0551-stop-looking-find-the-meditator.mp3",
+   "guid": "open-treasury-stop-looking-find-the-meditator-20261227",
+   "title": "Stop Looking, Find the Meditator: Stephan Bodian’s Infinite Awakening",
+   "pubDate": "Tue, 29 Dec 2026 04:29:06 GMT",
+   "duration": "17:04",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/stop-looking-find-the-meditator/",
+   "bytes": 8200556,
+   "sha256": "e466f8a5abd518e38cedd8f7da7174ff20251a0ad3e3eaab779a9d163d7019b6",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/stop-looking-find-the-meditator/stop-looking-find-the-meditator.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/stop-looking-find-the-meditator/stop-looking-find-the-meditator.mp3"
+   ]
+  },
+  {
+   "file": "0550-turning-the-light-around-loch-kelly.mp3",
+   "guid": "open-treasury-turning-the-light-around-loch-kelly-20261227",
+   "title": "Turning the Light Around: Loch Kelly",
+   "pubDate": "Tue, 29 Dec 2026 04:21:35 GMT",
+   "duration": "23:34",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/turning-the-light-around-loch-kelly/",
+   "bytes": 11317201,
+   "sha256": "4c7ab5672791b0330553117b534f8aef11e33321db0aceb4bf0bfd301f36cc61",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/turning-the-light-around-loch-kelly/turning-the-light-around-loch-kelly.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/turning-the-light-around-loch-kelly/turning-the-light-around-loch-kelly.mp3"
+   ]
+  },
+  {
+   "file": "0549-crazy-cloud-ikkyu.mp3",
+   "guid": "open-treasury-crazy-cloud-ikkyu-20261227",
+   "title": "Crazy Cloud: Ikkyu, the monk who left a forwarding address",
+   "pubDate": "Tue, 29 Dec 2026 04:13:04 GMT",
+   "duration": "22:42",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/crazy-cloud-ikkyu/",
+   "bytes": 10898665,
+   "sha256": "15eaa99e2309c768f122db1d154b5ccec16b8901f7dde00d83caa4a776edeb98",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/crazy-cloud-ikkyu/crazy-cloud-ikkyu.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/crazy-cloud-ikkyu/crazy-cloud-ikkyu.mp3"
+   ]
+  },
+  {
+   "file": "0548-wild-ivy-hakuin.mp3",
+   "guid": "open-treasury-wild-ivy-hakuin-20261227",
+   "title": "Wild Ivy: Hakuin, the boy who was scared of the bathtub",
+   "pubDate": "Tue, 29 Dec 2026 04:00:39 GMT",
+   "duration": "29:44",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/wild-ivy-hakuin/",
+   "bytes": 14275745,
+   "sha256": "f50301f9ccc5ee5d475b369f10c8be3dfd860635c55bd50eadd993f722fa2d6a",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/wild-ivy-hakuin/wild-ivy-hakuin.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/wild-ivy-hakuin/wild-ivy-hakuin.mp3"
+   ]
+  },
+  {
+   "file": "0547-small-glimpses-many-times.mp3",
+   "guid": "open-treasury-small-glimpses-many-times-20261227",
+   "title": "Small Glimpses, Many Times: Loch Kelly’s Shift into Freedom",
+   "pubDate": "Tue, 29 Dec 2026 03:49:22 GMT",
+   "duration": "25:44",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/small-glimpses-many-times/",
+   "bytes": 12359252,
+   "sha256": "bec736e47d9823d1442ff71f39580688361c5e0a32bfcc07be390d284824bc00",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/small-glimpses-many-times/small-glimpses-many-times.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/small-glimpses-many-times/small-glimpses-many-times.mp3"
+   ]
+  },
+  {
+   "file": "0546-shinzen-young-dream-yogis-trekcho.mp3",
+   "guid": "open-treasury-shinzen-young-dream-yogis-trekcho-20261227",
+   "title": "Shinzen Young for Dream Yogis and Trekchö Practitioners",
+   "pubDate": "Tue, 29 Dec 2026 03:38:03 GMT",
+   "duration": "38:36",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/shinzen-young-dream-yogis-trekcho/",
+   "bytes": 18533916,
+   "sha256": "4ff1b3ce13621ee04bc45f6ca480eebb0d83208432b76db98c008765482942df",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/shinzen-young-dream-yogis-trekcho/shinzen-young-dream-yogis-trekcho.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/shinzen-young-dream-yogis-trekcho/shinzen-young-dream-yogis-trekcho.mp3"
+   ]
+  },
+  {
    "file": "0545-standing-on-your-own-two-feet.mp3",
    "guid": "open-treasury-standing-on-your-own-two-feet-20261227",
    "title": "Standing on Your Own Two Feet: Adyashanti",
