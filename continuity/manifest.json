@@ -4,6 +4,34 @@
  "generated": "2026-12-27",
  "episodes": [
   {
+   "file": "0545-standing-on-your-own-two-feet.mp3",
+   "guid": "open-treasury-standing-on-your-own-two-feet-20261227",
+   "title": "Standing on Your Own Two Feet: Adyashanti",
+   "pubDate": "Tue, 29 Dec 2026 03:15:34 GMT",
+   "duration": "36:53",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/standing-on-your-own-two-feet/",
+   "bytes": 17710868,
+   "sha256": "c42dafdd6e7d2f02320477bc3c74802bc8d1076d9c84c787871e3d2f59b3bf74",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/standing-on-your-own-two-feet/standing-on-your-own-two-feet.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/standing-on-your-own-two-feet/standing-on-your-own-two-feet.mp3"
+   ]
+  },
+  {
+   "file": "0544-wait-for-your-next-thought.mp3",
+   "guid": "open-treasury-wait-for-your-next-thought-20261227",
+   "title": "Wait for Your Next Thought: Who’s Any Good Among the Modern Nondual Teachers",
+   "pubDate": "Tue, 29 Dec 2026 03:01:33 GMT",
+   "duration": "37:05",
+   "page": "https://gigachadmma69.github.io/open-treasury/ep/wait-for-your-next-thought/",
+   "bytes": 17809426,
+   "sha256": "24a90ace4bd986c427ffc5383e932068e372ce4fd81d5039ba235eb236c2fe94",
+   "urls": [
+    "https://gigachadmma69.github.io/open-treasury/ep/wait-for-your-next-thought/wait-for-your-next-thought.mp3",
+    "https://raw.githubusercontent.com/gigachadmma69/open-treasury/main/ep/wait-for-your-next-thought/wait-for-your-next-thought.mp3"
+   ]
+  },
+  {
    "file": "0543-who-teaches-the-teachers.mp3",
    "guid": "open-treasury-who-teaches-the-teachers-20261227",
    "title": "Who Teaches the Teachers: Twelve Meditators and the Books They Hand You",
